@@ -1,0 +1,2361 @@
+4437 09:03:27.936809 --- Starting bitbake server pid 4437 at 2026-03-22 09:03:27.936765 ---
+4437 09:03:27.938336 Started bitbake server pid 4437
+4437 09:03:27.938632 Entering server connection loop
+4437 09:03:27.938702 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+4437 09:03:27.939312 Accepting [<socket.socket fd=4, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+4437 09:03:27.940690 Processing Client
+4437 09:03:27.940780 Connecting Client
+4437 09:03:27.941397 Running command ['setFeatures', [2, 1]]
+4437 09:03:27.941472 Sending reply (None, None)
+4437 09:03:27.941611 Command Completed (socket: True)
+4437 09:03:27.942927 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': [], 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-q3HyZsbPZIjc/agent.1891', 'SSH_AGENT_PID': '1892', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1607,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1607', 'WINDOWID': '52428803', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'TEMPLATECONF': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/templates/default', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers', 'add-layer', '../layers/meta-yocto']]
+4437 09:03:27.953748 Sending reply (None, 'bb.BBHandledException()\nTraceback (most recent call last):\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 91, in runCommand\n    result = command_method(self, commandline)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 291, in updateConfig\n    command.cooker.updateConfigOpts(options, environment, cmdline)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 516, in updateConfigOpts\n    self.reset()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 1782, in reset\n    self.initConfigurationData()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 300, in initConfigurationData\n    self.databuilder.parseBaseConfiguration()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 277, in parseBaseConfiguration\n    self.data = self.parseConfigurationFiles(self.prefiles, self.postfiles)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 397, in parseConfigurationFiles\n    raise bb.BBHandledException()\nbb.BBHandledException\n')
+4437 09:03:27.953892 Command Completed (socket: True)
+4437 09:03:27.954246 Running command ['clientComplete']
+4437 09:03:27.961249 Sending reply (None, 'bb.BBHandledException()\nTraceback (most recent call last):\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 71, in runCommand\n    self.cooker.init_configdata()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 201, in init_configdata\n    self.initConfigurationData()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 300, in initConfigurationData\n    self.databuilder.parseBaseConfiguration()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 277, in parseBaseConfiguration\n    self.data = self.parseConfigurationFiles(self.prefiles, self.postfiles)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 397, in parseConfigurationFiles\n    raise bb.BBHandledException()\nbb.BBHandledException\n')
+4437 09:03:27.961432 Command Completed (socket: True)
+4437 09:03:28.211549 Processing Client
+4437 09:03:28.211796 Disconnecting Client (socket: True)
+4437 09:03:28.212039 No timeout, exiting.
+4437 09:03:28.940789 Exiting (socket: True)
+4437 09:03:28.941891 Exiting as we could obtain the lock
+4443 09:03:29.505298 --- Starting bitbake server pid 4443 at 2026-03-22 09:03:29.505255 ---
+4443 09:03:29.506824 Started bitbake server pid 4443
+4443 09:03:29.507130 Entering server connection loop
+4443 09:03:29.507176 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+4443 09:03:29.507904 Accepting [<socket.socket fd=4, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+4443 09:03:29.509265 Processing Client
+4443 09:03:29.509352 Connecting Client
+4443 09:03:29.509991 Running command ['setFeatures', [2, 1]]
+4443 09:03:29.510065 Sending reply (None, None)
+4443 09:03:29.510201 Command Completed (socket: True)
+4443 09:03:29.511854 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': [], 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-q3HyZsbPZIjc/agent.1891', 'SSH_AGENT_PID': '1892', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1607,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1607', 'WINDOWID': '52428803', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'TEMPLATECONF': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/templates/default', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers', 'add-layer', '../layers/meta-raspberrypi']]
+4443 09:03:29.521298 Sending reply (None, 'bb.BBHandledException()\nTraceback (most recent call last):\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 91, in runCommand\n    result = command_method(self, commandline)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 291, in updateConfig\n    command.cooker.updateConfigOpts(options, environment, cmdline)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 516, in updateConfigOpts\n    self.reset()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 1782, in reset\n    self.initConfigurationData()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 300, in initConfigurationData\n    self.databuilder.parseBaseConfiguration()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 277, in parseBaseConfiguration\n    self.data = self.parseConfigurationFiles(self.prefiles, self.postfiles)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 397, in parseConfigurationFiles\n    raise bb.BBHandledException()\nbb.BBHandledException\n')
+4443 09:03:29.521436 Command Completed (socket: True)
+4443 09:03:29.521890 Running command ['clientComplete']
+4443 09:03:29.528836 Sending reply (None, 'bb.BBHandledException()\nTraceback (most recent call last):\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 71, in runCommand\n    self.cooker.init_configdata()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 201, in init_configdata\n    self.initConfigurationData()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 300, in initConfigurationData\n    self.databuilder.parseBaseConfiguration()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 277, in parseBaseConfiguration\n    self.data = self.parseConfigurationFiles(self.prefiles, self.postfiles)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 397, in parseConfigurationFiles\n    raise bb.BBHandledException()\nbb.BBHandledException\n')
+4443 09:03:29.529005 Command Completed (socket: True)
+4443 09:03:29.779204 Processing Client
+4443 09:03:29.779554 Disconnecting Client (socket: True)
+4443 09:03:29.780134 No timeout, exiting.
+4443 09:03:30.781501 Exiting (socket: True)
+4443 09:03:30.782423 Exiting as we could obtain the lock
+10968 09:32:17.319558 --- Starting bitbake server pid 10968 at 2026-03-22 09:32:17.319515 ---
+10968 09:32:17.321230 Started bitbake server pid 10968
+10968 09:32:17.321574 Entering server connection loop
+10968 09:32:17.321621 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+10968 09:32:17.322236 Accepting [<socket.socket fd=4, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+10968 09:32:17.324664 Processing Client
+10968 09:32:17.324765 Connecting Client
+10968 09:32:17.325387 Running command ['setFeatures', [2, 1]]
+10968 09:32:17.325464 Sending reply (None, None)
+10968 09:32:17.325603 Command Completed (socket: True)
+10968 09:32:17.327639 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': [], 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-q3HyZsbPZIjc/agent.1891', 'SSH_AGENT_PID': '1892', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1607,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1607', 'WINDOWID': '52428803', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'TEMPLATECONF': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/templates/default', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', '-p']]
+10968 09:32:17.337400 Sending reply (None, 'bb.BBHandledException()\nTraceback (most recent call last):\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 91, in runCommand\n    result = command_method(self, commandline)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 291, in updateConfig\n    command.cooker.updateConfigOpts(options, environment, cmdline)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 516, in updateConfigOpts\n    self.reset()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 1782, in reset\n    self.initConfigurationData()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 300, in initConfigurationData\n    self.databuilder.parseBaseConfiguration()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 277, in parseBaseConfiguration\n    self.data = self.parseConfigurationFiles(self.prefiles, self.postfiles)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 397, in parseConfigurationFiles\n    raise bb.BBHandledException()\nbb.BBHandledException\n')
+10968 09:32:17.337553 Command Completed (socket: True)
+10968 09:32:17.585586 Processing Client
+10968 09:32:17.585841 Disconnecting Client (socket: True)
+10968 09:32:17.586087 No timeout, exiting.
+10968 09:32:18.587406 Exiting (socket: True)
+10968 09:32:18.588397 Exiting as we could obtain the lock
+11018 09:34:45.021532 --- Starting bitbake server pid 11018 at 2026-03-22 09:34:45.021492 ---
+11018 09:34:45.023151 Started bitbake server pid 11018
+11018 09:34:45.023595 Entering server connection loop
+11018 09:34:45.023680 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+11018 09:34:45.024430 Accepting [<socket.socket fd=4, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+11018 09:34:45.025913 Processing Client
+11018 09:34:45.026023 Connecting Client
+11018 09:34:45.026707 Running command ['setFeatures', [2, 1]]
+11018 09:34:45.026787 Sending reply (None, None)
+11018 09:34:45.026945 Command Completed (socket: True)
+11018 09:34:45.028113 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': [], 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-q3HyZsbPZIjc/agent.1891', 'SSH_AGENT_PID': '1892', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1607,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1607', 'WINDOWID': '52428803', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'TEMPLATECONF': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/templates/default', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', '-p']]
+11018 09:34:46.978622 Sending reply (None, 'bb.BBHandledException()\nTraceback (most recent call last):\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/parse/parse_py/ConfHandler.py", line 93, in include_single_file\n    bb.parse.handle(fn, data, True)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/parse/__init__.py", line 119, in handle\n    return h[\'handle\'](fn, data, include, baseconfig)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/parse/parse_py/ConfHandler.py", line 121, in handle\n    abs_fn = resolve_file(fn, data)\n             ^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/parse/__init__.py", line 139, in resolve_file\n    raise IOError(errno.ENOENT, "file %s not found in %s" % (fn, bbpath))\nFileNotFoundError: [Errno 2] file conf/multiconfig/.conf not found in /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky:/home/henrique/bitbake-builds/build:/home/henrique/bitbake-builds/layers/openembedded-core/meta:/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp:/home/henrique/bitbake-builds/layers/meta-raspberrypi\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 164, in wrapped\n    return func(fn, *args)\n           ^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 181, in parse_config_file\n    return bb.parse.handle(fn, data, include, baseconfig=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/parse/__init__.py", line 119, in handle\n    return h[\'handle\'](fn, data, include, baseconfig)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/parse/parse_py/ConfHandler.py", line 154, in handle\n    statements.eval(data)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/parse/ast.py", line 20, in eval\n    statement.eval(data)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/parse/ast.py", line 42, in eval\n    bb.parse.ConfHandler.include(self.filename, s, self.lineno, data, "include required")\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/parse/parse_py/ConfHandler.py", line 70, in include\n    include_single_file(parentfn, fn, lineno, data, error_out)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/parse/parse_py/ConfHandler.py", line 97, in include_single_file\n    raise ParseError("Could not %s file %s" % (error_out, fn), parentfn, lineno)\nbb.parse.ParseError: ParseError at /home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/bitbake.conf:828: Could not include required file conf/multiconfig/.conf\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 91, in runCommand\n    result = command_method(self, commandline)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 291, in updateConfig\n    command.cooker.updateConfigOpts(options, environment, cmdline)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 516, in updateConfigOpts\n    self.reset()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 1782, in reset\n    self.initConfigurationData()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 300, in initConfigurationData\n    self.databuilder.parseBaseConfiguration()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 277, in parseBaseConfiguration\n    self.data = self.parseConfigurationFiles(self.prefiles, self.postfiles)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 485, in parseConfigurationFiles\n    data = parse_config_file(os.path.join("conf", "bitbake.conf"), data)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 176, in wrapped\n    raise bb.BBHandledException()\nbb.BBHandledException\n')
+11018 09:34:46.979054 Command Completed (socket: True)
+11018 09:34:47.222505 Processing Client
+11018 09:34:47.222851 Disconnecting Client (socket: True)
+11018 09:34:47.223255 No timeout, exiting.
+11018 09:34:48.224780 Exiting (socket: True)
+11018 09:34:48.226956 Exiting as we could obtain the lock
+12564 09:44:08.747939 --- Starting bitbake server pid 12564 at 2026-03-22 09:44:08.747891 ---
+12564 09:44:08.749526 Started bitbake server pid 12564
+12564 09:44:08.749928 Entering server connection loop
+12564 09:44:08.749979 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+12564 09:44:08.750594 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+12564 09:44:08.751861 Processing Client
+12564 09:44:08.751949 Connecting Client
+12564 09:44:08.752594 Running command ['setFeatures', [2, 1]]
+12564 09:44:08.752693 Sending reply (None, None)
+12564 09:44:08.752835 Command Completed (socket: True)
+12564 09:44:08.754098 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-q3HyZsbPZIjc/agent.1891', 'SSH_AGENT_PID': '1892', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1607,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1607', 'WINDOWID': '52428803', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:/home/henrique/bitbake-builds/layers/bitbake/lib:/home/henrique/bitbake-builds/layers/bitbake/lib:/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'TEMPLATECONF': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/templates/default', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', '-p']]
+12564 09:44:10.197861 Sending reply (None, 'bb.BBHandledException()\nTraceback (most recent call last):\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 90, in runCommand\n    result = command_method(self, commandline)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/command.py", line 290, in updateConfig\n    command.cooker.updateConfigOpts(options, environment, cmdline)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 463, in updateConfigOpts\n    self.reset()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 1736, in reset\n    self.initConfigurationData()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 283, in initConfigurationData\n    self.databuilder.parseBaseConfiguration()\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cookerdata.py", line 267, in parseBaseConfiguration\n    bb.event.fire(bb.event.ConfigParsed(), self.data)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/event.py", line 232, in fire\n    fire_class_handlers(event, d)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/event.py", line 131, in fire_class_handlers\n    execute_handler(name, handler, event, d)\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/event.py", line 102, in execute_handler\n    ret = handler(event, d)\n          ^^^^^^^^^^^^^^^^^\n  File "/home/henrique/bitbake-builds/layers/openembedded-core/meta/classes-global/base.bbclass", line 268, in defaultbase_eventhandler\n    setup_hosttools_dir(d.getVar(\'HOSTTOOLS_DIR\'), \'HOSTTOOLS\', d)\n  File "/home/henrique/bitbake-builds/layers/openembedded-core/meta/classes-global/base.bbclass", line 127, in setup_hosttools_dir\n    bb.fatal("The following required tools (as specified by HOSTTOOLS) appear to be unavailable in PATH, please install them in order to proceed:\\n  %s" % " ".join(notfound))\n  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/__init__.py", line 218, in fatal\n    raise BBHandledException()\nbb.BBHandledException\n')
+12564 09:44:10.198029 Command Completed (socket: True)
+12564 09:44:10.445218 Processing Client
+12564 09:44:10.445430 Disconnecting Client (socket: True)
+12564 09:44:10.446206 No timeout, exiting.
+12564 09:44:10.546760 Exiting (socket: True)
+12564 09:44:10.547979 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+16739 09:53:13.404827 --- Starting bitbake server pid 16739 at 2026-03-22 09:53:13.404778 ---
+16739 09:53:13.406406 Started bitbake server pid 16739
+16739 09:53:13.406791 Entering server connection loop
+16739 09:53:13.406844 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+16739 09:53:13.407671 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+16739 09:53:13.408997 Processing Client
+16739 09:53:13.409085 Connecting Client
+16739 09:53:13.409746 Running command ['setFeatures', [2, 1]]
+16739 09:53:13.409827 Sending reply (None, None)
+16739 09:53:13.409968 Command Completed (socket: True)
+16739 09:53:13.411131 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-q3HyZsbPZIjc/agent.1891', 'SSH_AGENT_PID': '1892', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1607,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1607', 'WINDOWID': '52428803', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:/home/henrique/bitbake-builds/layers/bitbake/lib:/home/henrique/bitbake-builds/layers/bitbake/lib:/home/henrique/bitbake-builds/layers/bitbake/lib:/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'TEMPLATECONF': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/templates/default', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', '-p']]
+16739 09:53:14.744343 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=16739) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+16739 09:53:16.925592 Sending reply (None, None)
+16739 09:53:16.926255 Command Completed (socket: True)
+16739 09:53:16.926765 Running command ['getVariable', 'BBINCLUDELOGS']
+16739 09:53:16.927252 Sending reply ('yes', None)
+16739 09:53:16.927518 Command Completed (socket: True)
+16739 09:53:16.928024 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+16739 09:53:16.928276 Sending reply (None, None)
+16739 09:53:16.928537 Command Completed (socket: True)
+16739 09:53:16.928898 Running command ['getSetVariable', 'BB_CONSOLELOG']
+16739 09:53:16.929554 Sending reply ('/home/henrique/bitbake-builds/build/tmp/log/cooker/raspberrypi0-wifi/20260322125314.log', None)
+16739 09:53:16.929874 Command Completed (socket: True)
+16739 09:53:16.930354 Running command ['getSetVariable', 'BB_LOGCONFIG']
+16739 09:53:16.930560 Sending reply (None, None)
+16739 09:53:16.930843 Command Completed (socket: True)
+16739 09:53:16.939204 Running command ['getUIHandlerNum']
+16739 09:53:16.939407 Sending reply (1, None)
+16739 09:53:16.939718 Command Completed (socket: True)
+16739 09:53:16.940524 Running command ['setEventMask', 1, 20, {'BitBake.RunQueue.HashEquiv': 19, 'BitBake.SigGen.HashEquiv': 19}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+16739 09:53:16.940786 Sending reply (True, None)
+16739 09:53:16.941083 Command Completed (socket: True)
+16739 09:53:16.941588 Running command ['getVariable', 'BB_DEFAULT_TASK']
+16739 09:53:16.941762 Sending reply ('build', None)
+16739 09:53:16.941992 Command Completed (socket: True)
+16739 09:53:16.942623 Running command ['setConfig', 'cmd', 'build']
+16739 09:53:16.942845 Sending reply (None, None)
+16739 09:53:16.943113 Command Completed (socket: True)
+16739 09:53:16.943615 Running command ['getVariable', 'BBTARGETS']
+16739 09:53:16.943791 Sending reply (None, None)
+16739 09:53:16.944013 Command Completed (socket: True)
+16739 09:53:16.944703 Running command ['parseFiles']
+16739 09:53:16.945114 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x75b32174d790>>
+16739 09:53:16.945202 Sending reply (True, None)
+16739 09:53:16.945448 Command Completed (socket: True)
+16739 09:53:16.974927 Parsing started
+/home/henrique/bitbake-builds/layers/openembedded-core/meta/classes-global/sanity.bbclass:489: DeprecationWarning: This process (pid=16739) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=16739) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+16739 09:53:18.345512 Parse cache valid
+16739 09:55:59.006366 Processing Client
+16739 09:55:59.006929 Disconnecting Client (socket: True)
+16739 09:55:59.160083 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x75b32174d790>>
+16739 09:55:59.161504 Parse cache invalidated
+16739 09:55:59.161591 No timeout, exiting.
+16739 09:55:59.262136 Exiting (socket: True)
+16739 09:55:59.275765 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+56253 20:45:00.892846 --- Starting bitbake server pid 56253 at 2026-04-20 20:45:00.892800 ---
+56253 20:45:00.894584 Started bitbake server pid 56253
+56253 20:45:00.895001 Entering server connection loop
+56253 20:45:00.895053 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+56253 20:45:00.896355 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+56253 20:45:00.897130 Processing Client
+56253 20:45:00.897230 Connecting Client
+56253 20:45:00.898011 Running command ['setFeatures', [2, 1]]
+56253 20:45:00.898089 Sending reply (None, None)
+56253 20:45:00.898230 Command Completed (socket: True)
+56253 20:45:00.899774 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-jnDVwYlBeoUu/agent.1896', 'SSH_AGENT_PID': '1897', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1611,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1611', 'WINDOWID': '73400323', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', '-s']]
+56253 20:45:02.036845 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=56253) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+56253 20:45:04.021031 Sending reply (None, None)
+56253 20:45:04.021775 Command Completed (socket: True)
+56253 20:45:04.022850 Running command ['getVariable', 'BBINCLUDELOGS']
+56253 20:45:04.023358 Sending reply ('yes', None)
+56253 20:45:04.023672 Command Completed (socket: True)
+56253 20:45:04.024391 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+56253 20:45:04.024650 Sending reply (None, None)
+56253 20:45:04.024969 Command Completed (socket: True)
+56253 20:45:04.025584 Running command ['getSetVariable', 'BB_CONSOLELOG']
+56253 20:45:04.026258 Sending reply ('/home/henrique/bitbake-builds/build/tmp/log/cooker/raspberrypi0-2w-64/20260420234501.log', None)
+56253 20:45:04.026530 Command Completed (socket: True)
+56253 20:45:04.027151 Running command ['getSetVariable', 'BB_LOGCONFIG']
+56253 20:45:04.027354 Sending reply (None, None)
+56253 20:45:04.027608 Command Completed (socket: True)
+56253 20:45:04.033379 Running command ['getUIHandlerNum']
+56253 20:45:04.033583 Sending reply (1, None)
+56253 20:45:04.033869 Command Completed (socket: True)
+56253 20:45:04.034629 Running command ['setEventMask', 1, 20, {}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+56253 20:45:04.034865 Sending reply (True, None)
+56253 20:45:04.035186 Command Completed (socket: True)
+56253 20:45:04.035705 Running command ['getVariable', 'BB_DEFAULT_TASK']
+56253 20:45:04.035919 Sending reply ('build', None)
+56253 20:45:04.036154 Command Completed (socket: True)
+56253 20:45:04.036683 Running command ['setConfig', 'cmd', 'build']
+56253 20:45:04.036823 Sending reply (None, None)
+56253 20:45:04.037082 Command Completed (socket: True)
+56253 20:45:04.037590 Running command ['getVariable', 'BBTARGETS']
+56253 20:45:04.037698 Sending reply (None, None)
+56253 20:45:04.037943 Command Completed (socket: True)
+56253 20:45:04.038595 Running command ['showVersions']
+56253 20:45:04.039213 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7a8553620560>>
+56253 20:45:04.039343 Sending reply (True, None)
+56253 20:45:04.039626 Command Completed (socket: True)
+56253 20:45:04.046930 Parsing started
+Process Parser-3:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2025, in run
+    self.realrun()
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2081, in realrun
+    self.results.join_thread()
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 151, in join_thread
+    self._jointhread()
+  File "/usr/lib/python3.12/multiprocessing/util.py", line 227, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 219, in _finalize_join
+    thread.join()
+  File "/usr/lib/python3.12/threading.py", line 1147, in join
+    self._wait_for_tstate_lock()
+  File "/usr/lib/python3.12/threading.py", line 1167, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2013, in catch_sig
+    self.handle_sig(signum, frame)
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2020, in handle_sig
+    signal.default_int_handler(signum, frame)
+KeyboardInterrupt
+Process Parser-4:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2025, in run
+    self.realrun()
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2081, in realrun
+    self.results.join_thread()
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 151, in join_thread
+    self._jointhread()
+  File "/usr/lib/python3.12/multiprocessing/util.py", line 227, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 219, in _finalize_join
+    thread.join()
+  File "/usr/lib/python3.12/threading.py", line 1147, in join
+    self._wait_for_tstate_lock()
+  File "/usr/lib/python3.12/threading.py", line 1167, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2013, in catch_sig
+    self.handle_sig(signum, frame)
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2020, in handle_sig
+    signal.default_int_handler(signum, frame)
+KeyboardInterrupt
+56253 20:45:04.605126 Parse cache valid
+56253 20:47:15.034859 Disconnecting Client (socket: True)
+56253 20:47:45.035308 Idle loop didn't finish queued commands after 30s, exiting.
+56253 20:47:47.697118 Parse cache invalidated
+56253 20:47:47.697250 Exiting (socket: True)
+56253 20:47:47.708084 Exiting as we could obtain the lock
+ERROR: Parsing halted due to errors, see error messages above
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+56645 20:47:48.592368 --- Starting bitbake server pid 56645 at 2026-04-20 20:47:48.592306 ---
+56645 20:47:48.595091 Started bitbake server pid 56645
+56645 20:47:48.597073 Entering server connection loop
+56645 20:47:48.597157 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+56645 20:47:48.598161 Accepting [<socket.socket fd=5, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+56645 20:47:48.599934 Processing Client
+56645 20:47:48.600053 Connecting Client
+56645 20:47:48.601061 Running command ['setFeatures', [2, 1]]
+56645 20:47:48.601190 Sending reply (None, None)
+56645 20:47:48.603023 Command Completed (socket: True)
+56645 20:47:48.603532 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-jnDVwYlBeoUu/agent.1896', 'SSH_AGENT_PID': '1897', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1611,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1611', 'WINDOWID': '41943043', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', '-s']]
+56645 20:47:49.946006 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=56645) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+56645 20:47:51.752490 Sending reply (None, None)
+56645 20:47:51.752966 Command Completed (socket: True)
+56645 20:47:51.754096 Running command ['getVariable', 'BBINCLUDELOGS']
+56645 20:47:51.754445 Sending reply ('yes', None)
+56645 20:47:51.754703 Command Completed (socket: True)
+56645 20:47:51.755161 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+56645 20:47:51.755314 Sending reply (None, None)
+56645 20:47:51.755478 Command Completed (socket: True)
+56645 20:47:51.755963 Running command ['getSetVariable', 'BB_CONSOLELOG']
+56645 20:47:51.756395 Sending reply ('/home/henrique/bitbake-builds/build/tmp/log/cooker/raspberrypi0-2w-64/20260420234748.log', None)
+56645 20:47:51.756819 Command Completed (socket: True)
+56645 20:47:51.756981 Running command ['getSetVariable', 'BB_LOGCONFIG']
+56645 20:47:51.757084 Sending reply (None, None)
+56645 20:47:51.759861 Command Completed (socket: True)
+56645 20:47:51.760793 Running command ['getUIHandlerNum']
+56645 20:47:51.760951 Sending reply (1, None)
+56645 20:47:51.761167 Command Completed (socket: True)
+56645 20:47:51.761493 Running command ['setEventMask', 1, 20, {}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+56645 20:47:51.761647 Sending reply (True, None)
+56645 20:47:51.761825 Command Completed (socket: True)
+56645 20:47:51.762089 Running command ['getVariable', 'BB_DEFAULT_TASK']
+56645 20:47:51.762206 Sending reply ('build', None)
+56645 20:47:51.762381 Command Completed (socket: True)
+56645 20:47:51.762626 Running command ['setConfig', 'cmd', 'build']
+56645 20:47:51.762726 Sending reply (None, None)
+56645 20:47:51.762937 Command Completed (socket: True)
+56645 20:47:51.763160 Running command ['getVariable', 'BBTARGETS']
+56645 20:47:51.763299 Sending reply (None, None)
+56645 20:47:51.763460 Command Completed (socket: True)
+56645 20:47:51.763706 Running command ['showVersions']
+56645 20:47:51.763990 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7a46e6b00500>>
+56645 20:47:51.764036 Sending reply (True, None)
+56645 20:47:51.764216 Command Completed (socket: True)
+56645 20:47:51.764931 Parsing started
+56645 20:47:56.513969 Parse cache valid
+56645 20:54:25.507884 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7a46e6b00500>>
+56645 20:54:25.758864 Processing Client
+56645 20:54:25.759180 Disconnecting Client (socket: True)
+56645 20:54:25.759759 Parse cache invalidated
+56645 20:54:25.759822 No timeout, exiting.
+56645 20:54:25.860226 Exiting (socket: True)
+56645 20:54:25.873156 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+56921 20:55:18.117382 --- Starting bitbake server pid 56921 at 2026-04-20 20:55:18.117334 ---
+56921 20:55:18.119189 Started bitbake server pid 56921
+56921 20:55:18.119560 Entering server connection loop
+56921 20:55:18.119623 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+56921 20:55:18.120257 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+56921 20:55:18.121842 Processing Client
+56921 20:55:18.121956 Connecting Client
+56921 20:55:18.122620 Running command ['setFeatures', [2, 1]]
+56921 20:55:18.122697 Sending reply (None, None)
+56921 20:55:18.122836 Command Completed (socket: True)
+56921 20:55:18.124082 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-jnDVwYlBeoUu/agent.1896', 'SSH_AGENT_PID': '1897', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1611,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1611', 'WINDOWID': '41943043', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', '-p']]
+56921 20:55:19.354781 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=56921) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+56921 20:55:21.058415 Sending reply (None, None)
+56921 20:55:21.058775 Command Completed (socket: True)
+56921 20:55:21.059158 Running command ['getVariable', 'BBINCLUDELOGS']
+56921 20:55:21.059350 Sending reply ('yes', None)
+56921 20:55:21.059473 Command Completed (socket: True)
+56921 20:55:21.059727 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+56921 20:55:21.059825 Sending reply (None, None)
+56921 20:55:21.059949 Command Completed (socket: True)
+56921 20:55:21.060166 Running command ['getSetVariable', 'BB_CONSOLELOG']
+56921 20:55:21.060403 Sending reply ('/home/henrique/bitbake-builds/build/tmp/log/cooker/raspberrypi0-2w-64/20260420235518.log', None)
+56921 20:55:21.060509 Command Completed (socket: True)
+56921 20:55:21.060741 Running command ['getSetVariable', 'BB_LOGCONFIG']
+56921 20:55:21.060822 Sending reply (None, None)
+56921 20:55:21.060939 Command Completed (socket: True)
+56921 20:55:21.065482 Running command ['getUIHandlerNum']
+56921 20:55:21.065594 Sending reply (1, None)
+56921 20:55:21.065739 Command Completed (socket: True)
+56921 20:55:21.066036 Running command ['setEventMask', 1, 20, {'BitBake.SigGen.HashEquiv': 19, 'BitBake.RunQueue.HashEquiv': 19}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+56921 20:55:21.066176 Sending reply (True, None)
+56921 20:55:21.066335 Command Completed (socket: True)
+56921 20:55:21.066618 Running command ['getVariable', 'BB_DEFAULT_TASK']
+56921 20:55:21.066725 Sending reply ('build', None)
+56921 20:55:21.066906 Command Completed (socket: True)
+56921 20:55:21.067166 Running command ['setConfig', 'cmd', 'build']
+56921 20:55:21.067286 Sending reply (None, None)
+56921 20:55:21.067444 Command Completed (socket: True)
+56921 20:55:21.067610 Running command ['getVariable', 'BBTARGETS']
+56921 20:55:21.067682 Sending reply (None, None)
+56921 20:55:21.067817 Command Completed (socket: True)
+56921 20:55:21.068110 Running command ['parseFiles']
+56921 20:55:21.068410 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7fa13390f8f0>>
+56921 20:55:21.068467 Sending reply (True, None)
+56921 20:55:21.068676 Command Completed (socket: True)
+56921 20:55:21.082065 Parsing started
+56921 20:55:34.901182 Parse cache valid
+56921 20:55:36.448573 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7fa13390f8f0>>
+56921 20:55:36.699673 Processing Client
+56921 20:55:36.700174 Disconnecting Client (socket: True)
+56921 20:55:36.701261 Parse cache invalidated
+56921 20:55:36.701390 No timeout, exiting.
+56921 20:55:36.801756 Exiting (socket: True)
+56921 20:55:36.812867 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+57272 21:01:01.490829 --- Starting bitbake server pid 57272 at 2026-04-20 21:01:01.490781 ---
+57272 21:01:01.492500 Started bitbake server pid 57272
+57272 21:01:01.492849 Entering server connection loop
+57272 21:01:01.492923 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+57272 21:01:01.493535 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+57272 21:01:01.495097 Processing Client
+57272 21:01:01.495186 Connecting Client
+57272 21:01:01.495827 Running command ['setFeatures', [2, 1]]
+57272 21:01:01.495926 Sending reply (None, None)
+57272 21:01:01.496068 Command Completed (socket: True)
+57272 21:01:01.497337 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-jnDVwYlBeoUu/agent.1896', 'SSH_AGENT_PID': '1897', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1611,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1611', 'WINDOWID': '41943043', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', '-c', 'checknetwork', 'core-image-minimal']]
+57272 21:01:02.627171 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=57272) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+57272 21:01:04.231848 Sending reply (None, None)
+57272 21:01:04.232428 Command Completed (socket: True)
+57272 21:01:04.232795 Running command ['getVariable', 'BBINCLUDELOGS']
+57272 21:01:04.233086 Sending reply ('yes', None)
+57272 21:01:04.233250 Command Completed (socket: True)
+57272 21:01:04.233669 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+57272 21:01:04.233824 Sending reply (None, None)
+57272 21:01:04.234063 Command Completed (socket: True)
+57272 21:01:04.234601 Running command ['getSetVariable', 'BB_CONSOLELOG']
+57272 21:01:04.235076 Sending reply ('/home/henrique/bitbake-builds/build/tmp/log/cooker/raspberrypi0-2w-64/20260421000101.log', None)
+57272 21:01:04.235238 Command Completed (socket: True)
+57272 21:01:04.235589 Running command ['getSetVariable', 'BB_LOGCONFIG']
+57272 21:01:04.235729 Sending reply (None, None)
+57272 21:01:04.235866 Command Completed (socket: True)
+57272 21:01:04.241903 Running command ['getUIHandlerNum']
+57272 21:01:04.242099 Sending reply (1, None)
+57272 21:01:04.242327 Command Completed (socket: True)
+57272 21:01:04.243077 Running command ['setEventMask', 1, 20, {'BitBake.SigGen.HashEquiv': 19, 'BitBake.RunQueue.HashEquiv': 19}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+57272 21:01:04.243251 Sending reply (True, None)
+57272 21:01:04.243799 Command Completed (socket: True)
+57272 21:01:04.244003 Running command ['setConfig', 'cmd', 'checknetwork']
+57272 21:01:04.244116 Sending reply (None, None)
+57272 21:01:04.244654 Command Completed (socket: True)
+57272 21:01:04.244831 Running command ['buildTargets', ['core-image-minimal'], 'checknetwork']
+57272 21:01:04.245163 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7a42ed565b20>>
+57272 21:01:04.245228 Sending reply (True, None)
+57272 21:01:04.245423 Command Completed (socket: True)
+57272 21:01:04.256601 Parsing started
+57272 21:01:13.242450 Parse cache valid
+--2026-04-20 21:01:18--  http://downloads.yoctoproject.org/releases/uninative/4.9/x86_64-nativesdk-libc-4.9.tar.xz
+Resolving downloads.yoctoproject.org (downloads.yoctoproject.org)... 2a01:4f9:3070:3985::2, 37.27.135.249
+Connecting to downloads.yoctoproject.org (downloads.yoctoproject.org)|2a01:4f9:3070:3985::2|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 7164424 (6.8M) [application/octet-stream]
+Saving to: ‘/home/henrique/bitbake-builds/build/downloads/uninative/4c03d1ed2b7b4e823aca4a1a23d8f2e322f1770fc10e859adcede5777aff4f3a/x86_64-nativesdk-libc-4.9.tar.xz.tmp’
+
+
+2026-04-20 21:01:24 (1.29 MB/s) - ‘/home/henrique/bitbake-builds/build/downloads/uninative/4c03d1ed2b7b4e823aca4a1a23d8f2e322f1770fc10e859adcede5777aff4f3a/x86_64-nativesdk-libc-4.9.tar.xz.tmp’ saved [7164424/7164424]
+
+57272 21:01:27.686719 Registering idle function <function BBCooker.buildTargets.<locals>.buildTargetsIdle at 0x7a42d130fe20>
+57272 21:01:27.686806 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7a42ed565b20>>
+57272 21:01:31.580445 Removing idle function <function BBCooker.buildTargets.<locals>.buildTargetsIdle at 0x7a42d130fe20> at idleFinish
+57272 21:01:31.832130 Processing Client
+57272 21:01:31.832342 Disconnecting Client (socket: True)
+57272 21:01:31.833054 Parse cache invalidated
+57272 21:01:31.833122 No timeout, exiting.
+57272 21:01:31.933444 Exiting (socket: True)
+57272 21:01:31.946212 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+2873 18:18:06.672587 --- Starting bitbake server pid 2873 at 2026-04-25 18:18:06.672541 ---
+2873 18:18:06.674154 Started bitbake server pid 2873
+2873 18:18:06.674463 Entering server connection loop
+2873 18:18:06.674520 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+2873 18:18:06.675222 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+2873 18:18:06.676415 Processing Client
+2873 18:18:06.676492 Connecting Client
+2873 18:18:06.677125 Running command ['setFeatures', [2, 1]]
+2873 18:18:06.677197 Sending reply (None, None)
+2873 18:18:06.677333 Command Completed (socket: True)
+2873 18:18:06.678691 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-Z2wXLRiA6TWg/agent.1872', 'SSH_AGENT_PID': '1873', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1575,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1575', 'WINDOWID': '48234499', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', 'core-image-minimal']]
+2873 18:18:07.718014 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=2873) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+2873 18:18:09.675251 Sending reply (None, None)
+2873 18:18:09.675951 Command Completed (socket: True)
+2873 18:18:09.676818 Running command ['getVariable', 'BBINCLUDELOGS']
+2873 18:18:09.677263 Sending reply ('yes', None)
+2873 18:18:09.677556 Command Completed (socket: True)
+2873 18:18:09.678173 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+2873 18:18:09.678386 Sending reply (None, None)
+2873 18:18:09.678629 Command Completed (socket: True)
+2873 18:18:09.679225 Running command ['getSetVariable', 'BB_CONSOLELOG']
+2873 18:18:09.679752 Sending reply ('/home/henrique/bitbake-builds/build/tmp/log/cooker/raspberrypi0-2w-64/20260425211806.log', None)
+2873 18:18:09.679988 Command Completed (socket: True)
+2873 18:18:09.680657 Running command ['getSetVariable', 'BB_LOGCONFIG']
+2873 18:18:09.680898 Sending reply (None, None)
+2873 18:18:09.681192 Command Completed (socket: True)
+2873 18:18:09.691121 Running command ['getUIHandlerNum']
+2873 18:18:09.691387 Sending reply (1, None)
+2873 18:18:09.691665 Command Completed (socket: True)
+2873 18:18:09.692443 Running command ['setEventMask', 1, 20, {'BitBake.SigGen.HashEquiv': 19, 'BitBake.RunQueue.HashEquiv': 19}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+2873 18:18:09.692674 Sending reply (True, None)
+2873 18:18:09.692937 Command Completed (socket: True)
+2873 18:18:09.693601 Running command ['getVariable', 'BB_DEFAULT_TASK']
+2873 18:18:09.693783 Sending reply ('build', None)
+2873 18:18:09.694040 Command Completed (socket: True)
+2873 18:18:09.694714 Running command ['setConfig', 'cmd', 'build']
+2873 18:18:09.694901 Sending reply (None, None)
+2873 18:18:09.695223 Command Completed (socket: True)
+2873 18:18:09.695841 Running command ['buildTargets', ['core-image-minimal'], 'build']
+2873 18:18:09.696328 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x78f7e41f5b20>>
+2873 18:18:09.696416 Sending reply (True, None)
+2873 18:18:09.696678 Command Completed (socket: True)
+2873 18:18:09.716954 Parsing started
+/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-worker:210: DeprecationWarning: This process (pid=3933) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-worker:210: DeprecationWarning: This process (pid=198244) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 198305 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 367607 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 367693 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 367721 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 415011 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 465275 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 465351 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 465361 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 746652 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 759009 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 759588 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 776989 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 778398 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 779062 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 779788 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 782753 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 785545 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 787388 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 787609 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 787658 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 788019 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 791221 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 791998 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 797324 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 799908 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 805652 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 805815 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 805911 
+Server will shut down after all clients exit.
+2873 18:18:10.531223 Parse cache valid
+2873 18:23:49.257803 Registering idle function <function BBCooker.buildTargets.<locals>.buildTargetsIdle at 0x78f7caf82980>
+2873 18:23:49.257898 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x78f7e41f5b20>>
+2873 18:24:51.496131 Running command ['ping']
+2873 18:24:51.496312 Sending reply ('Still alive!', None)
+2873 18:24:51.496681 Command Completed (socket: True)
+2873 18:26:01.078985 Running command ['ping']
+2873 18:26:01.079092 Sending reply ('Still alive!', None)
+2873 18:26:01.079265 Command Completed (socket: True)
+2873 18:28:12.040945 Running command ['ping']
+2873 18:28:12.041218 Sending reply ('Still alive!', None)
+2873 18:28:12.041609 Command Completed (socket: True)
+2873 18:38:19.507915 Running command ['ping']
+2873 18:38:19.508190 Sending reply ('Still alive!', None)
+2873 18:38:19.508710 Command Completed (socket: True)
+2873 18:58:30.645098 Running command ['ping']
+2873 18:58:30.645188 Sending reply ('Still alive!', None)
+2873 18:58:30.645416 Command Completed (socket: True)
+2873 19:08:14.487635 Running command ['ping']
+2873 19:08:14.487733 Sending reply ('Still alive!', None)
+2873 19:08:14.488093 Command Completed (socket: True)
+2873 19:10:05.901259 Running command ['ping']
+2873 19:10:05.901357 Sending reply ('Still alive!', None)
+2873 19:10:05.901584 Command Completed (socket: True)
+2873 19:11:52.907277 Running command ['ping']
+2873 19:11:52.907374 Sending reply ('Still alive!', None)
+2873 19:11:52.907619 Command Completed (socket: True)
+2873 19:12:53.053250 Running command ['ping']
+2873 19:12:53.053337 Sending reply ('Still alive!', None)
+2873 19:12:53.053545 Command Completed (socket: True)
+2873 19:42:49.707049 Running command ['ping']
+2873 19:42:49.707145 Sending reply ('Still alive!', None)
+2873 19:42:49.707366 Command Completed (socket: True)
+2873 19:43:49.799212 Running command ['ping']
+2873 19:43:49.799309 Sending reply ('Still alive!', None)
+2873 19:43:49.799538 Command Completed (socket: True)
+2873 19:44:49.942259 Running command ['ping']
+2873 19:44:49.942346 Sending reply ('Still alive!', None)
+2873 19:44:49.943576 Command Completed (socket: True)
+2873 19:46:38.202490 Running command ['ping']
+2873 19:46:38.202582 Sending reply ('Still alive!', None)
+2873 19:46:38.202986 Command Completed (socket: True)
+2873 19:49:17.091528 Running command ['ping']
+2873 19:49:17.091629 Sending reply ('Still alive!', None)
+2873 19:49:17.091872 Command Completed (socket: True)
+2873 19:50:17.233520 Running command ['ping']
+2873 19:50:17.233609 Sending reply ('Still alive!', None)
+2873 19:50:17.233818 Command Completed (socket: True)
+2873 19:51:17.373835 Running command ['ping']
+2873 19:51:17.373928 Sending reply ('Still alive!', None)
+2873 19:51:17.374140 Command Completed (socket: True)
+2873 19:52:17.517603 Running command ['ping']
+2873 19:52:17.517702 Sending reply ('Still alive!', None)
+2873 19:52:17.519532 Command Completed (socket: True)
+2873 19:53:17.654412 Running command ['ping']
+2873 19:53:17.654504 Sending reply ('Still alive!', None)
+2873 19:53:17.654700 Command Completed (socket: True)
+2873 19:54:17.798899 Running command ['ping']
+2873 19:54:17.798990 Sending reply ('Still alive!', None)
+2873 19:54:17.799189 Command Completed (socket: True)
+2873 19:55:17.932604 Running command ['ping']
+2873 19:55:17.932695 Sending reply ('Still alive!', None)
+2873 19:55:17.932898 Command Completed (socket: True)
+2873 19:56:18.062598 Running command ['ping']
+2873 19:56:18.062706 Sending reply ('Still alive!', None)
+2873 19:56:18.062957 Command Completed (socket: True)
+2873 19:57:18.191994 Running command ['ping']
+2873 19:57:18.192087 Sending reply ('Still alive!', None)
+2873 19:57:18.192909 Command Completed (socket: True)
+2873 19:58:18.331776 Running command ['ping']
+2873 19:58:18.331867 Sending reply ('Still alive!', None)
+2873 19:58:18.332053 Command Completed (socket: True)
+2873 19:59:18.464188 Running command ['ping']
+2873 19:59:18.464285 Sending reply ('Still alive!', None)
+2873 19:59:18.464524 Command Completed (socket: True)
+2873 20:01:42.403343 Running command ['ping']
+2873 20:01:42.403464 Sending reply ('Still alive!', None)
+2873 20:01:42.403688 Command Completed (socket: True)
+2873 20:05:59.408561 Running command ['ping']
+2873 20:05:59.408657 Sending reply ('Still alive!', None)
+2873 20:05:59.408883 Command Completed (socket: True)
+2873 20:06:59.542870 Running command ['ping']
+2873 20:06:59.542960 Sending reply ('Still alive!', None)
+2873 20:06:59.543179 Command Completed (socket: True)
+2873 20:07:59.674798 Running command ['ping']
+2873 20:07:59.674884 Sending reply ('Still alive!', None)
+2873 20:07:59.675084 Command Completed (socket: True)
+2873 20:08:59.809803 Running command ['ping']
+2873 20:08:59.809890 Sending reply ('Still alive!', None)
+2873 20:08:59.810071 Command Completed (socket: True)
+2873 20:09:59.933731 Running command ['ping']
+2873 20:09:59.933815 Sending reply ('Still alive!', None)
+2873 20:09:59.934003 Command Completed (socket: True)
+2873 20:11:00.071590 Running command ['ping']
+2873 20:11:00.071681 Sending reply ('Still alive!', None)
+2873 20:11:00.071902 Command Completed (socket: True)
+2873 20:12:00.202936 Running command ['ping']
+2873 20:12:00.203025 Sending reply ('Still alive!', None)
+2873 20:12:00.203233 Command Completed (socket: True)
+2873 20:13:00.332584 Running command ['ping']
+2873 20:13:00.332677 Sending reply ('Still alive!', None)
+2873 20:13:00.332901 Command Completed (socket: True)
+2873 20:14:00.457596 Running command ['ping']
+2873 20:14:00.457691 Sending reply ('Still alive!', None)
+2873 20:14:00.457908 Command Completed (socket: True)
+2873 20:15:00.593579 Running command ['ping']
+2873 20:15:00.593672 Sending reply ('Still alive!', None)
+2873 20:15:00.593894 Command Completed (socket: True)
+2873 20:16:00.721804 Running command ['ping']
+2873 20:16:00.721892 Sending reply ('Still alive!', None)
+2873 20:16:00.722082 Command Completed (socket: True)
+2873 20:17:00.851904 Running command ['ping']
+2873 20:17:00.851996 Sending reply ('Still alive!', None)
+2873 20:17:00.852203 Command Completed (socket: True)
+2873 20:18:00.983617 Running command ['ping']
+2873 20:18:00.983712 Sending reply ('Still alive!', None)
+2873 20:18:00.983943 Command Completed (socket: True)
+2873 20:19:01.117608 Running command ['ping']
+2873 20:19:01.117700 Sending reply ('Still alive!', None)
+2873 20:19:01.117914 Command Completed (socket: True)
+2873 20:20:01.252969 Running command ['ping']
+2873 20:20:01.253049 Sending reply ('Still alive!', None)
+2873 20:20:01.253214 Command Completed (socket: True)
+2873 20:21:01.358602 Running command ['ping']
+2873 20:21:01.358693 Sending reply ('Still alive!', None)
+2873 20:21:01.359051 Command Completed (socket: True)
+2873 21:00:04.144918 Running command ['ping']
+2873 21:00:04.145017 Sending reply ('Still alive!', None)
+2873 21:00:04.148526 Command Completed (socket: True)
+2873 21:02:57.877791 Running command ['ping']
+2873 21:02:57.877887 Sending reply ('Still alive!', None)
+2873 21:02:57.878076 Command Completed (socket: True)
+2873 21:09:23.861730 Running command ['ping']
+2873 21:09:23.861825 Sending reply ('Still alive!', None)
+2873 21:09:23.862036 Command Completed (socket: True)
+2873 21:15:32.033868 Running command ['ping']
+2873 21:15:32.033958 Sending reply ('Still alive!', None)
+2873 21:15:32.034159 Command Completed (socket: True)
+2873 21:20:04.226519 Running command ['ping']
+2873 21:20:04.226616 Sending reply ('Still alive!', None)
+2873 21:20:04.227003 Command Completed (socket: True)
+2873 21:21:40.995245 Running command ['ping']
+2873 21:21:40.995338 Sending reply ('Still alive!', None)
+2873 21:21:40.995561 Command Completed (socket: True)
+2873 21:23:22.788859 Running command ['ping']
+2873 21:23:22.788966 Sending reply ('Still alive!', None)
+2873 21:23:22.789217 Command Completed (socket: True)
+2873 21:38:30.147580 Running command ['ping']
+2873 21:38:30.147667 Sending reply ('Still alive!', None)
+2873 21:38:30.147851 Command Completed (socket: True)
+2873 21:39:30.276560 Running command ['ping']
+2873 21:39:30.276653 Sending reply ('Still alive!', None)
+2873 21:39:30.276861 Command Completed (socket: True)Server refused shutdown.  Remaining client fds: 1
+Client pids: 881961 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 882365 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 882405 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 920031 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 920310 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 920796 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 920942 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 936019 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 936517 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 936564 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 944186 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 944337 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 944382 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 957713 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 957956 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 958236 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 961677 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 962566 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 965962 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 983328 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 983606 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 983714 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1011640
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1014425
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1014509
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1023667
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1023864
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1024038
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1024074
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1034610
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1035080
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 2
+Client pids: 1035491
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1035521
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1044835
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1045431
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1045535
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1064848
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1065273
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1065332
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1071332
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1071361
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1071385
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1081575
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1082153
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1084062
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1084626
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1091033
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1091623
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1103116
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1091703
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1103463
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1103769
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1103829
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1123047
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1123415
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1123557
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1152244
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1162888
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1165124
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1170796
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1177205
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1177329
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1177558
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1177615
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1186299
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1187429
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1189633
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1190333
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1200561
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1205300
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1223265
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1224037
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1225498
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1226045
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1172065
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1228595
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1265705
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1268068
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1268182
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1273395
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1278018
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 2
+Client pids: 1278344
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1278353
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1286994
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1287152
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1287426
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1287486
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1294128
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1294281
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1294475
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1294515
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1295136
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1295177
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1295351
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1295387
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1296974
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1297067
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1297242
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1297276
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1301732
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1301955
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1302145
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1314908
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1315160
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1315416
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1325202
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1325413
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1325591
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1325627
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1329560
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1329705
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1329879
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1329915
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1333259
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1333353
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1333527
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1333563
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1338178
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1338445
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1338619
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1348281
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1348629
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1348691
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1368386
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1372350
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1372366
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1382411
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1383361
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1383803
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1386175
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1387090
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1387115
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1387154
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1389586
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1389669
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1390561
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1390764
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1403143
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1404037
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1411410
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1411801
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1412641
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1418572
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1418687
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1418824
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1424163
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1424638
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1434655
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1435526
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1441797
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1444545
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1445713
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1435623
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1452102
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1452120
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1452371
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1452469
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1469727
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1470352
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1470466
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1479264
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1479342
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1479415
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1515029
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1539283
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1540684
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1540857
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1562251
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1563351
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1563932
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1579039
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1579192
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1579438
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1579507
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1580500
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1580531
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1580751
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1581367
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1581733
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1581943
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1583889
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1583964
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1584115
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1584585
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1585472
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1585613
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1585727
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1585828
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1586079
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1586181
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1596960
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1597502
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1597539
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1605825
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1606222
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1606246
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1606998
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1607155
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1610904
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1611011
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1611046
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1611408
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1623191
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1623275
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1623329
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1628846
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1628943
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1629168
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1629213
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1645233
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1645297
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1645326
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1651430
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1651727
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1652072
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1652200
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1652297
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1652376
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1652445
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1652513
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1654257
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1654366
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1654429
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1654708
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1654863
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1655139
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1659209
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1659350
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1659579
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1659630
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1664965
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1665362
+Server will shut down after all clients exit.
+/home/henrique/bitbake-builds/layers/bitbake/lib/hashserv/sqlite.py:448: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute(query, data)
+Error talking to server: 
+[Client ] Connection lost
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1677719
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1677850
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1678051
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1678108
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1686386
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1686725
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1687680
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1687807
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1692091
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1692122
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1692517
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1692613
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1736137
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1736341
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1736683
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1739570
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1739676
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1740063
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1740154
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1744156
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1745285
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1767459
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1767608
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1767683
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1767960
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1787074
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1787433
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1787785
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1788036
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1788299
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1788535
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1788833
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1789130
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1789566
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1789789
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1790147
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1790570
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1791030
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1791531
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1791754
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1792024
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1792383
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1792776
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1800300
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1801123
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1801748
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1801891
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1802123
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1803117
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1803283
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1803663
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1811775
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1811852
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1812492
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1812633
+Server will shut down after all clients exit.
+
+2873 21:40:30.408335 Running command ['ping']
+2873 21:40:30.408444 Sending reply ('Still alive!', None)
+2873 21:40:30.408644 Command Completed (socket: True)
+2873 21:41:30.537037 Running command ['ping']
+2873 21:41:30.537131 Sending reply ('Still alive!', None)
+2873 21:41:30.537549 Command Completed (socket: True)
+2873 21:42:30.644716 Running command ['ping']
+2873 21:42:30.644800 Sending reply ('Still alive!', None)
+2873 21:42:30.644967 Command Completed (socket: True)
+2873 21:47:31.297312 Running command ['ping']
+2873 21:47:31.297417 Sending reply ('Still alive!', None)
+2873 21:47:31.297616 Command Completed (socket: True)
+2873 21:48:31.440616 Running command ['ping']
+2873 21:48:31.440704 Sending reply ('Still alive!', None)
+2873 21:48:31.440899 Command Completed (socket: True)
+2873 21:52:34.233144 Running command ['ping']
+2873 21:52:34.233229 Sending reply ('Still alive!', None)
+2873 21:52:34.233428 Command Completed (socket: True)
+2873 22:17:32.096610 Running command ['ping']
+2873 22:17:32.096701 Sending reply ('Still alive!', None)
+2873 22:17:32.097077 Command Completed (socket: True)
+2873 22:18:54.306031 Running command ['ping']
+2873 22:18:54.306238 Sending reply ('Still alive!', None)
+2873 22:18:54.306448 Command Completed (socket: True)
+2873 22:29:44.555890 Running command ['ping']
+2873 22:29:44.555985 Sending reply ('Still alive!', None)
+2873 22:29:44.558533 Command Completed (socket: True)
+2873 22:30:44.698072 Running command ['ping']
+2873 22:30:44.698167 Sending reply ('Still alive!', None)
+2873 22:30:44.698378 Command Completed (socket: True)
+2873 22:31:44.829564 Running command ['ping']
+2873 22:31:44.829652 Sending reply ('Still alive!', None)
+2873 22:31:44.829843 Command Completed (socket: True)
+2873 22:40:55.552854 Running command ['ping']
+2873 22:40:55.552950 Sending reply ('Still alive!', None)
+2873 22:40:55.553320 Command Completed (socket: True)
+2873 23:21:22.268343 Running command ['ping']
+2873 23:21:22.269714 Sending reply ('Still alive!', None)
+2873 23:21:22.270170 Command Completed (socket: True)
+2873 23:31:08.345679 Running command ['ping']
+2873 23:31:08.345779 Sending reply ('Still alive!', None)
+2873 23:31:08.345979 Command Completed (socket: True)
+2873 23:42:25.531542 Running command ['ping']
+2873 23:42:25.531691 Sending reply ('Still alive!', None)
+2873 23:42:25.531880 Command Completed (socket: True)
+2873 23:43:25.662910 Running command ['ping']
+2873 23:43:25.663062 Sending reply ('Still alive!', None)
+2873 23:43:25.663277 Command Completed (socket: True)
+2873 23:44:25.795255 Running command ['ping']
+2873 23:44:25.795348 Sending reply ('Still alive!', None)
+2873 23:44:25.795571 Command Completed (socket: True)
+2873 23:45:25.932311 Running command ['ping']
+2873 23:45:25.933224 Sending reply ('Still alive!', None)
+2873 23:45:25.933487 Command Completed (socket: True)
+2873 23:46:26.065936 Running command ['ping']
+2873 23:46:26.066499 Sending reply ('Still alive!', None)
+2873 23:46:26.066741 Command Completed (socket: True)
+2873 23:47:26.202364 Running command ['ping']
+2873 23:47:26.202470 Sending reply ('Still alive!', None)
+2873 23:47:26.202817 Command Completed (socket: True)
+2873 23:49:23.849563 Running command ['ping']
+2873 23:49:23.849659 Sending reply ('Still alive!', None)
+2873 23:49:23.850313 Command Completed (socket: True)
+2873 23:50:23.959903 Running command ['ping']
+2873 23:50:23.960111 Sending reply ('Still alive!', None)
+2873 23:50:23.960867 Command Completed (socket: True)
+2873 23:53:23.953620 Running command ['ping']
+2873 23:53:23.953709 Sending reply ('Still alive!', None)
+2873 23:53:23.953890 Command Completed (socket: True)
+2873 23:54:24.115847 Running command ['ping']
+2873 23:54:24.115936 Sending reply ('Still alive!', None)
+2873 23:54:24.116122 Command Completed (socket: True)
+2873 23:55:57.789975 Running command ['ping']
+2873 23:55:57.790064 Sending reply ('Still alive!', None)
+2873 23:55:57.790387 Command Completed (socket: True)
+2873 23:59:12.983447 Running command ['ping']
+2873 23:59:12.983538 Sending reply ('Still alive!', None)
+2873 23:59:12.984537 Command Completed (socket: True)
+2873 00:02:03.660596 Running command ['ping']
+2873 00:02:03.660695 Sending reply ('Still alive!', None)
+2873 00:02:03.660915 Command Completed (socket: True)
+2873 00:09:17.885548 Running command ['ping']
+2873 00:09:17.885636 Sending reply ('Still alive!', None)
+2873 00:09:17.885981 Command Completed (socket: True)
+2873 00:17:04.817247 Running command ['ping']
+2873 00:17:04.817342 Sending reply ('Still alive!', None)
+2873 00:17:04.819515 Command Completed (socket: True)
+2873 00:18:35.267405 Running command ['ping']
+2873 00:18:35.267496 Sending reply ('Still alive!', None)
+2873 00:18:35.267668 Command Completed (socket: True)
+2873 00:19:35.410153 Running command ['ping']
+2873 00:19:35.410240 Sending reply ('Still alive!', None)
+2873 00:19:35.410455 Command Completed (socket: True)
+2873 00:25:03.475111 Running command ['ping']
+2873 00:25:03.475206 Sending reply ('Still alive!', None)
+2873 00:25:03.475445 Command Completed (socket: True)
+2873 00:26:03.621101 Running command ['ping']
+2873 00:26:03.621199 Sending reply ('Still alive!', None)
+2873 00:26:03.621424 Command Completed (socket: True)
+2873 00:39:33.680234 Running command ['ping']
+2873 00:39:33.680473 Sending reply ('Still alive!', None)
+2873 00:39:33.680759 Command Completed (socket: True)
+2873 01:12:24.021429 Running command ['ping']
+2873 01:12:24.021515 Sending reply ('Still alive!', None)
+2873 01:12:24.021705 Command Completed (socket: True)
+2873 01:13:24.131678 Running command ['ping']
+2873 01:13:24.131761 Sending reply ('Still alive!', None)
+2873 01:13:24.132088 Command Completed (socket: True)
+2873 01:14:55.634539 Running command ['ping']
+2873 01:14:55.634610 Sending reply ('Still alive!', None)
+2873 01:14:55.634743 Command Completed (socket: True)
+2873 01:18:19.258279 Running command ['ping']
+2873 01:18:19.266206 Sending reply ('Still alive!', None)
+2873 01:18:19.272174 Command Completed (socket: True)
+2873 01:20:08.231350 Running command ['ping']
+2873 01:20:08.231449 Sending reply ('Still alive!', None)
+2873 01:20:08.249669 Command Completed (socket: True)
+2873 01:31:28.440841 Running command ['ping']
+2873 01:31:28.440939 Sending reply ('Still alive!', None)
+2873 01:31:28.441125 Command Completed (socket: True)
+2873 01:34:16.635644 Running command ['ping']
+2873 01:34:16.635731 Sending reply ('Still alive!', None)
+2873 01:34:16.635902 Command Completed (socket: True)
+2873 01:35:16.775874 Running command ['ping']
+2873 01:35:16.775963 Sending reply ('Still alive!', None)
+2873 01:35:16.776160 Command Completed (socket: True)
+2873 01:37:38.844692 Running command ['ping']
+2873 01:37:38.844779 Sending reply ('Still alive!', None)
+2873 01:37:38.844964 Command Completed (socket: True)
+2873 01:38:38.994005 Running command ['ping']
+2873 01:38:38.994098 Sending reply ('Still alive!', None)
+2873 01:38:38.994308 Command Completed (socket: True)
+2873 01:39:39.131882 Running command ['ping']
+2873 01:39:39.131966 Sending reply ('Still alive!', None)
+2873 01:39:39.132677 Command Completed (socket: True)
+2873 01:40:39.260191 Running command ['ping']
+2873 01:40:39.260287 Sending reply ('Still alive!', None)
+2873 01:40:39.260517 Command Completed (socket: True)
+2873 01:41:39.395555 Running command ['ping']
+2873 01:41:39.395655 Sending reply ('Still alive!', None)
+2873 01:41:39.395885 Command Completed (socket: True)
+2873 01:42:39.533339 Running command ['ping']
+2873 01:42:39.533446 Sending reply ('Still alive!', None)
+2873 01:42:39.533664 Command Completed (socket: True)
+2873 01:43:39.669912 Running command ['ping']
+2873 01:43:39.670006 Sending reply ('Still alive!', None)
+2873 01:43:39.670192 Command Completed (socket: True)
+2873 01:44:39.802843 Running command ['ping']
+2873 01:44:39.802927 Sending reply ('Still alive!', None)
+2873 01:44:39.803109 Command Completed (socket: True)
+2873 01:45:39.945517 Running command ['ping']
+2873 01:45:39.945606 Sending reply ('Still alive!', None)
+2873 01:45:39.945804 Command Completed (socket: True)
+2873 01:46:40.091358 Running command ['ping']
+2873 01:46:40.091532 Sending reply ('Still alive!', None)
+2873 01:46:40.094511 Command Completed (socket: True)Server refused shutdown.  Remaining client fds: 1
+Client pids: 1886732
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1889954
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1891099
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1891339
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1892899
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1893083
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1893265
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1895232
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1895285
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1902594
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1903026
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1903470
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1903530
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1903608
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1903897
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1930509
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1930772
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1932217
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1932405
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1932619
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1933329
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1944690
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1956600
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1975523
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1976025
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1976125
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1984728
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1984753
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1984897
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1984939
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1986719
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1986753
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1987136
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1987206
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1988274
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1988301
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1988627
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1988685
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1995418
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1995451
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1995674
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1995726
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1996484
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1996523
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1996815
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1996845
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1997661
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1997687
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1997891
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1997933
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1999514
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1999591
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1999793
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 1999851
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2003472
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2006017
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2006892
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2006976
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2010463
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2010550
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2011001
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2011281
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2015253
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2015332
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2016636
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2016750
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 4
+Client pids: 2016682
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2016888
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2019270
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2019601
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2020224
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2020259
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2020336
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2020333
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2021853
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2022121
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2022912
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2023125
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2029155
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2030092
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2030819
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2030874
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 2
+Client pids: 2030902
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2031149
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2031727
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2031832
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 4
+Client pids: 2031807
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2031920
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2032893
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2032928
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2033170
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2033184
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2033251
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 2
+Client pids: 2033208
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2033448
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2033911
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2034289
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2034318
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2034350
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2034418
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2038440
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2038889
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2039506
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2039736
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2046361
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2046535
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2046851
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2046890
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2049231
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2049277
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2049576
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2049611
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2049736
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2049792
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 2
+Client pids: 2050404
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2050444
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2051722
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2051940
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2052762
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2052894
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2055218
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2055353
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 2
+Client pids: 2057055
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2057083
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2059112
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2059210
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2059891
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2060081
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2061768
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2062396
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2063098
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 2
+Client pids: 2063076
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2063241
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2166056
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2166220
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2261077
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2263852
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2264425
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2264671
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2265945
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2266391
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2284080
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2287877
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2288666
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2288667
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 4
+Client pids: 2289540
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2290201
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2290882
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2290552
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2291924
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2300833
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2300846
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 4
+Client pids: 2300865
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2300866
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2300935
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2301085
+Server will shut down after all clients exit.
+
+2873 01:47:40.231901 Running command ['ping']
+2873 01:47:40.232496 Sending reply ('Still alive!', None)
+2873 01:47:40.232741 Command Completed (socket: True)
+2873 01:48:40.366963 Running command ['ping']
+2873 01:48:40.367065 Sending reply ('Still alive!', None)
+2873 01:48:40.367299 Command Completed (socket: True)
+2873 01:49:40.497128 Running command ['ping']
+2873 01:49:40.497631 Sending reply ('Still alive!', None)
+2873 01:49:40.497887 Command Completed (socket: True)
+2873 01:50:40.632433 Running command ['ping']
+2873 01:50:40.632524 Sending reply ('Still alive!', None)
+2873 01:50:40.632725 Command Completed (socket: True)
+2873 01:51:40.761174 Running command ['ping']
+2873 01:51:40.761267 Sending reply ('Still alive!', None)
+2873 01:51:40.761504 Command Completed (socket: True)
+2873 01:52:40.897041 Running command ['ping']
+2873 01:52:40.897138 Sending reply ('Still alive!', None)
+2873 01:52:40.897330 Command Completed (socket: True)
+2873 01:53:41.035900 Running command ['ping']
+2873 01:53:41.035996 Sending reply ('Still alive!', None)
+2873 01:53:41.036219 Command Completed (socket: True)
+2873 01:54:41.169565 Running command ['ping']
+2873 01:54:41.169662 Sending reply ('Still alive!', None)
+2873 01:54:41.169888 Command Completed (socket: True)
+2873 01:55:41.306610 Running command ['ping']
+2873 01:55:41.306705 Sending reply ('Still alive!', None)
+2873 01:55:41.306919 Command Completed (socket: True)
+2873 01:56:41.460265 Running command ['ping']
+2873 01:56:41.460364 Sending reply ('Still alive!', None)
+2873 01:56:41.460611 Command Completed (socket: True)
+2873 01:57:41.593237 Running command ['ping']
+2873 01:57:41.593324 Sending reply ('Still alive!', None)
+2873 01:57:41.594373 Command Completed (socket: True)
+2873 01:58:41.737484 Running command ['ping']
+2873 01:58:41.737570 Sending reply ('Still alive!', None)
+2873 01:58:41.737755 Command Completed (socket: True)
+2873 01:59:41.885471 Running command ['ping']
+2873 01:59:41.885568 Sending reply ('Still alive!', None)
+2873 01:59:41.886354 Command Completed (socket: True)
+2873 02:00:42.036591 Running command ['ping']
+2873 02:00:42.036696 Sending reply ('Still alive!', None)
+2873 02:00:42.039551 Command Completed (socket: True)
+2873 02:59:55.254584 Running command ['ping']
+2873 02:59:55.254689 Sending reply ('Still alive!', None)
+2873 02:59:55.254897 Command Completed (socket: True)
+2873 03:00:58.765311 Running command ['ping']
+2873 03:00:58.797594 Sending reply ('Still alive!', None)
+2873 03:00:58.797842 Command Completed (socket: True)
+2873 03:06:03.234753 Running command ['ping']
+2873 03:06:03.234850 Sending reply ('Still alive!', None)
+2873 03:06:03.235078 Command Completed (socket: True)
+2873 03:07:03.372934 Running command ['ping']
+2873 03:07:03.373029 Sending reply ('Still alive!', None)
+2873 03:07:03.373255 Command Completed (socket: True)
+2873 03:08:17.375007 Running command ['ping']
+2873 03:08:17.375095 Sending reply ('Still alive!', None)
+2873 03:08:17.375492 Command Completed (socket: True)
+2873 03:09:50.087588 Running command ['ping']
+2873 03:09:50.087676 Sending reply ('Still alive!', None)
+2873 03:09:50.087879 Command Completed (socket: True)
+2873 03:10:50.189615 Running command ['ping']
+2873 03:10:50.189690 Sending reply ('Still alive!', None)
+2873 03:10:50.189991 Command Completed (socket: True)
+2873 03:11:50.285821 Running command ['ping']
+2873 03:11:50.286948 Sending reply ('Still alive!', None)
+2873 03:11:50.287175 Command Completed (socket: True)
+2873 03:12:50.392887 Running command ['ping']
+2873 03:12:50.392965 Sending reply ('Still alive!', None)
+2873 03:12:50.393268 Command Completed (socket: True)
+2873 03:29:37.121573 Running command ['ping']
+2873 03:29:37.121660 Sending reply ('Still alive!', None)
+2873 03:29:37.121847 Command Completed (socket: True)
+2873 03:54:32.840191 Running command ['ping']
+2873 03:54:32.840273 Sending reply ('Still alive!', None)
+2873 03:54:32.841288 Command Completed (socket: True)
+2873 04:08:36.124215 Running command ['ping']
+2873 04:08:36.124315 Sending reply ('Still alive!', None)
+2873 04:08:36.124561 Command Completed (socket: True)
+2873 04:10:32.559902 Running command ['ping']
+2873 04:10:32.559987 Sending reply ('Still alive!', None)
+2873 04:10:32.560193 Command Completed (socket: True)
+2873 04:11:32.693068 Running command ['ping']
+2873 04:11:32.693158 Sending reply ('Still alive!', None)
+2873 04:11:32.693346 Command Completed (socket: True)
+2873 04:13:54.166238 Running command ['ping']
+2873 04:13:54.166332 Sending reply ('Still alive!', None)
+2873 04:13:54.181727 Command Completed (socket: True)
+2873 04:14:54.293198 Running command ['ping']
+2873 04:14:54.293297 Sending reply ('Still alive!', None)
+2873 04:14:54.293700 Command Completed (socket: True)
+2873 04:15:54.399249 Running command ['ping']
+2873 04:15:54.399335 Sending reply ('Still alive!', None)
+2873 04:15:54.399587 Command Completed (socket: True)
+2873 04:16:54.513178 Running command ['ping']
+2873 04:16:54.513267 Sending reply ('Still alive!', None)
+2873 04:16:54.513473 Command Completed (socket: True)
+2873 04:17:54.625529 Running command ['ping']
+2873 04:17:54.625632 Sending reply ('Still alive!', None)
+2873 04:17:54.625870 Command Completed (socket: True)
+2873 04:18:54.733641 Running command ['ping']
+2873 04:18:54.734234 Sending reply ('Still alive!', None)
+2873 04:18:54.734904 Command Completed (socket: True)
+2873 04:21:23.467222 Running command ['ping']
+2873 04:21:23.467316 Sending reply ('Still alive!', None)
+2873 04:21:23.467560 Command Completed (socket: True)
+2873 04:38:34.365762 Running command ['ping']
+2873 04:38:34.365860 Sending reply ('Still alive!', None)
+2873 04:38:34.366087 Command Completed (socket: True)
+2873 04:39:34.443962 Running command ['ping']
+2873 04:39:34.444057 Sending reply ('Still alive!', None)
+2873 04:39:34.444261 Command Completed (socket: True)
+2873 04:40:34.525849 Running command ['ping']
+2873 04:40:34.525947 Sending reply ('Still alive!', None)
+2873 04:40:34.526162 Command Completed (socket: True)
+2873 04:41:34.611078 Running command ['ping']
+2873 04:41:34.611163 Sending reply ('Still alive!', None)
+2873 04:41:34.611351 Command Completed (socket: True)
+2873 04:42:34.688288 Running command ['ping']
+2873 04:42:34.688383 Sending reply ('Still alive!', None)
+2873 04:42:34.688610 Command Completed (socket: True)
+2873 04:43:34.765183 Running command ['ping']
+2873 04:43:34.765298 Sending reply ('Still alive!', None)
+2873 04:43:34.765529 Command Completed (socket: True)
+2873 04:44:34.841543 Running command ['ping']
+2873 04:44:34.841645 Sending reply ('Still alive!', None)
+2873 04:44:34.842055 Command Completed (socket: True)
+2873 04:50:52.686499 Removing idle function <function BBCooker.buildTargets.<locals>.buildTargetsIdle at 0x78f7caf82980> at idleFinish
+2873 04:50:52.946022 Processing Client
+2873 04:50:52.948800 Disconnecting Client (socket: True)
+2873 04:50:52.961590 Parse cache invalidated
+2873 04:50:52.962138 No timeout, exiting.
+2873 04:50:53.063673 Exiting (socket: True)
+2873 04:50:53.256812 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>

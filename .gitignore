@@ -1,0 +1,12 @@
+# Ignora pastas de saída e cache (o "pesado")
+build/tmp/
+build/sstate-cache/
+build/cache/
+build/downloads/
+
+# Ignora as imagens geradas (você pode subir apenas o link ou log se quiser)
+build/tmp/deploy/images/
+
+# Mantém apenas o que importa
+!build/conf/local.conf
+!build/conf/bblayers.conf
