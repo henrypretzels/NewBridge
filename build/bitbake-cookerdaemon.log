@@ -2584,3 +2584,782 @@ Server will shut down after all clients exit.
 5009 10:25:31.511057 Exiting (socket: True)
 5009 10:25:31.528274 Exiting as we could obtain the lock
 sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+9951 20:40:20.362096 --- Starting bitbake server pid 9951 at 2026-05-20 20:40:20.362047 ---
+9951 20:40:20.363699 Started bitbake server pid 9951
+9951 20:40:20.364046 Entering server connection loop
+9951 20:40:20.364103 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+9951 20:40:20.364828 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+9951 20:40:20.366328 Processing Client
+9951 20:40:20.366417 Connecting Client
+9951 20:40:20.367152 Running command ['setFeatures', [2, 1]]
+9951 20:40:20.367231 Sending reply (None, None)
+9951 20:40:20.367373 Command Completed (socket: True)
+9951 20:40:20.368875 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-1tnzEyXmOx5e/agent.1883', 'SSH_AGENT_PID': '1884', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1592,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1592', 'WINDOWID': '65011715', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers', 'show-layers']]
+9951 20:40:21.682285 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=9951) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+9951 20:40:23.304994 Sending reply (None, None)
+9951 20:40:23.305443 Command Completed (socket: True)
+9951 20:40:23.305848 Running command ['parseConfiguration']
+9951 20:40:23.311243 Sending reply (None, None)
+9951 20:40:23.311559 Command Completed (socket: True)
+9951 20:40:23.312293 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBMULTICONFIG',), {}]
+9951 20:40:23.312505 Sending reply (None, None)
+9951 20:40:23.312656 Command Completed (socket: True)
+9951 20:40:23.313217 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBPATH',), {}]
+9951 20:40:23.313378 Sending reply ('/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky:/home/henrique/bitbake-builds/build:/home/henrique/bitbake-builds/layers/openembedded-core/meta:/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp:/home/henrique/bitbake-builds/layers/meta-raspberrypi:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking:/home/henrique/bitbake-builds/layers/meta-newbridge', None)
+9951 20:40:23.313538 Command Completed (socket: True)
+9951 20:40:23.352593 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+9951 20:40:23.352769 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+9951 20:40:23.352954 Command Completed (socket: True)
+9951 20:40:23.353392 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+9951 20:40:23.353743 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+9951 20:40:23.353969 Command Completed (socket: True)
+9951 20:40:23.360738 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+9951 20:40:23.360955 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+9951 20:40:23.361619 Command Completed (socket: True)
+9951 20:40:23.361848 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+9951 20:40:23.362127 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+9951 20:40:23.362999 Command Completed (socket: True)
+9951 20:40:23.367068 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+9951 20:40:23.367184 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+9951 20:40:23.367431 Command Completed (socket: True)
+9951 20:40:23.367770 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+9951 20:40:23.367996 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+9951 20:40:23.368172 Command Completed (socket: True)
+9951 20:40:23.374990 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+9951 20:40:23.375254 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+9951 20:40:23.375588 Command Completed (socket: True)
+9951 20:40:23.375965 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+9951 20:40:23.376270 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+9951 20:40:23.376546 Command Completed (socket: True)
+9951 20:40:23.378895 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+9951 20:40:23.379204 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+9951 20:40:23.379439 Command Completed (socket: True)
+9951 20:40:23.379768 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+9951 20:40:23.380025 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+9951 20:40:23.380223 Command Completed (socket: True)
+9951 20:40:23.382153 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBPATH',), {}]
+9951 20:40:23.382333 Sending reply ('/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky:/home/henrique/bitbake-builds/build:/home/henrique/bitbake-builds/layers/openembedded-core/meta:/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp:/home/henrique/bitbake-builds/layers/meta-raspberrypi:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking:/home/henrique/bitbake-builds/layers/meta-newbridge', None)
+9951 20:40:23.382648 Command Completed (socket: True)
+9951 20:40:23.388376 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+9951 20:40:23.388521 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+9951 20:40:23.388755 Command Completed (socket: True)
+9951 20:40:23.389163 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+9951 20:40:23.389390 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+9951 20:40:23.389611 Command Completed (socket: True)
+9951 20:40:23.392904 Running command ['getLayerPriorities']
+9951 20:40:23.393542 Sending reply ([('core', '^/home/henrique/bitbake-builds/layers/openembedded-core/meta/', '^/home/henrique/bitbake-builds/layers/openembedded-core/meta/', 5), ('yocto', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/', 5), ('yoctobsp', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/', 5), ('raspberrypi', '^/home/henrique/bitbake-builds/layers/meta-raspberrypi/', '^/home/henrique/bitbake-builds/layers/meta-raspberrypi/', 9), ('openembedded-layer', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/', 5), ('meta-python', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/', 5), ('networking-layer', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/', 5), ('meta-newbridge', '^/home/henrique/bitbake-builds/layers/meta-newbridge/', '^/home/henrique/bitbake-builds/layers/meta-newbridge/', 10)], None)
+9951 20:40:23.395925 Command Completed (socket: True)
+9951 20:40:23.397909 Running command ['clientComplete']
+9951 20:40:23.398296 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7167e9f33dd0>>
+9951 20:40:23.398382 Sending reply (True, None)
+9951 20:40:23.398635 Command Completed (socket: True)
+9951 20:40:23.431282 Processing Client
+9951 20:40:23.431505 Disconnecting Client (socket: True)
+9951 20:40:23.435582 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7167e9f33dd0>>
+9951 20:40:23.436408 No timeout, exiting.
+9951 20:40:23.537365 Exiting (socket: True)
+9951 20:40:23.549468 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+10001 20:40:42.366762 --- Starting bitbake server pid 10001 at 2026-05-20 20:40:42.366714 ---
+10001 20:40:42.368510 Started bitbake server pid 10001
+10001 20:40:42.368890 Entering server connection loop
+10001 20:40:42.368965 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+10001 20:40:42.369585 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+10001 20:40:42.371198 Processing Client
+10001 20:40:42.371289 Connecting Client
+10001 20:40:42.371979 Running command ['setFeatures', [2, 1]]
+10001 20:40:42.372054 Sending reply (None, None)
+10001 20:40:42.372194 Command Completed (socket: True)
+10001 20:40:42.373495 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-1tnzEyXmOx5e/agent.1883', 'SSH_AGENT_PID': '1884', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1592,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1592', 'WINDOWID': '65011715', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', 'core-image-minimal']]
+10001 20:40:43.405740 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=10001) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+10001 20:40:44.777392 Sending reply (None, None)
+10001 20:40:44.778187 Command Completed (socket: True)
+10001 20:40:44.778754 Running command ['getVariable', 'BBINCLUDELOGS']
+10001 20:40:44.779197 Sending reply ('yes', None)
+10001 20:40:44.779457 Command Completed (socket: True)
+10001 20:40:44.780197 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+10001 20:40:44.780401 Sending reply (None, None)
+10001 20:40:44.780640 Command Completed (socket: True)
+10001 20:40:44.781327 Running command ['getSetVariable', 'BB_CONSOLELOG']
+10001 20:40:44.781955 Sending reply ('/home/henrique/bitbake-builds/build/tmp/log/cooker/raspberrypi0-2w-64/20260520234042.log', None)
+10001 20:40:44.782279 Command Completed (socket: True)
+10001 20:40:44.782811 Running command ['getSetVariable', 'BB_LOGCONFIG']
+10001 20:40:44.782986 Sending reply (None, None)
+10001 20:40:44.783219 Command Completed (socket: True)
+10001 20:40:44.792927 Running command ['getUIHandlerNum']
+10001 20:40:44.793148 Sending reply (1, None)
+10001 20:40:44.793425 Command Completed (socket: True)
+10001 20:40:44.794229 Running command ['setEventMask', 1, 20, {'BitBake.RunQueue.HashEquiv': 19, 'BitBake.SigGen.HashEquiv': 19}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+10001 20:40:44.794444 Sending reply (True, None)
+10001 20:40:44.794706 Command Completed (socket: True)
+10001 20:40:44.795405 Running command ['getVariable', 'BB_DEFAULT_TASK']
+10001 20:40:44.795614 Sending reply ('build', None)
+10001 20:40:44.795929 Command Completed (socket: True)
+10001 20:40:44.796512 Running command ['setConfig', 'cmd', 'build']
+10001 20:40:44.796697 Sending reply (None, None)
+10001 20:40:44.797026 Command Completed (socket: True)
+10001 20:40:44.797901 Running command ['buildTargets', ['core-image-minimal'], 'build']
+10001 20:40:44.798365 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x770a1f568fe0>>
+10001 20:40:44.798431 Sending reply (True, None)
+10001 20:40:44.798671 Command Completed (socket: True)
+10001 20:40:44.802663 Parsing started
+/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-worker:210: DeprecationWarning: This process (pid=10272) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-worker:210: DeprecationWarning: This process (pid=10766) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+/home/henrique/bitbake-builds/layers/bitbake/lib/hashserv/sqlite.py:448: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute(query, data)
+10001 20:40:45.619330 Parse cache valid
+10001 20:46:33.528057 Registering idle function <function BBCooker.buildTargets.<locals>.buildTargetsIdle at 0x770a05e420c0>
+10001 20:46:33.528142 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x770a1f568fe0>>
+10001 20:46:45.957917 Processing Client
+10001 20:46:45.959060 Disconnecting Client (socket: True)
+10001 20:47:15.960892 Idle loop didn't finish queued commands after 30s, exiting.
+10001 20:47:15.961703 Parse cache invalidated
+10001 20:47:15.962495 No timeout, exiting.
+10001 20:47:16.709493 Exiting (socket: True)
+10001 20:47:16.722284 Exiting as we could obtain the lock
+DEBUG: Reported task 8a144cd1c4ca14bbd8d9fc5d5d6068b28fa8b8db58097349d5fe57cd3ad22bcb as unihash 8a144cd1c4ca14bbd8d9fc5d5d6068b28fa8b8db58097349d5fe57cd3ad22bcb to unix:///home/henrique/bitbake-builds/build/hashserve.sock
+DEBUG: Python function sstate_report_unihash finished
+DEBUG: Executing python function sstate_create_and_sign_package
+DEBUG: Executing shell function sstate_archive_package
+DEBUG: Shell function sstate_archive_package finished
+DEBUG: Python function sstate_create_and_sign_package finished
+DEBUG: Executing python function sstate_hardcode_path_unpack
+DEBUG: Python function sstate_hardcode_path_unpack finished
+DEBUG: Executing python function uninative_changeinterp
+DEBUG: Python function uninative_changeinterp finished
+DEBUG: Staging files from /home/henrique/bitbake-builds/build/tmp/work/cortexa53-poky-linux/ssh-pregen-hostkeys/1.0/license-destdir to /home/henrique/bitbake-builds/build/tmp/deploy/licenses
+DEBUG: Python function sstate_task_postfunc finished
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+2570 22:02:20.356466 --- Starting bitbake server pid 2570 at 2026-05-25 22:02:20.356417 ---
+2570 22:02:20.358077 Started bitbake server pid 2570
+2570 22:02:20.358387 Entering server connection loop
+2570 22:02:20.358441 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+2570 22:02:20.359131 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+2570 22:02:20.360792 Processing Client
+2570 22:02:20.360880 Connecting Client
+2570 22:02:20.361546 Running command ['setFeatures', [2, 1]]
+2570 22:02:20.361623 Sending reply (None, None)
+2570 22:02:20.361758 Command Completed (socket: True)
+2570 22:02:20.363281 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-7NoOOAgrdVZ8/agent.1857', 'SSH_AGENT_PID': '1858', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1571,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1571', 'WINDOWID': '56623107', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers', 'show-layers']]
+2570 22:02:21.374276 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=2570) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+2570 22:02:23.196780 Sending reply (None, None)
+2570 22:02:23.197566 Command Completed (socket: True)
+2570 22:02:23.198223 Running command ['parseConfiguration']
+2570 22:02:23.206366 Sending reply (None, None)
+2570 22:02:23.206699 Command Completed (socket: True)
+2570 22:02:23.207819 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBMULTICONFIG',), {}]
+2570 22:02:23.208264 Sending reply (None, None)
+2570 22:02:23.208539 Command Completed (socket: True)
+2570 22:02:23.209514 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBPATH',), {}]
+2570 22:02:23.209863 Sending reply ('/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky:/home/henrique/bitbake-builds/build:/home/henrique/bitbake-builds/layers/openembedded-core/meta:/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp:/home/henrique/bitbake-builds/layers/meta-raspberrypi:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking:/home/henrique/bitbake-builds/layers/meta-newbridge', None)
+2570 22:02:23.210194 Command Completed (socket: True)
+2570 22:02:23.258976 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2570 22:02:23.259383 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2570 22:02:23.259675 Command Completed (socket: True)
+2570 22:02:23.260495 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2570 22:02:23.261321 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2570 22:02:23.261606 Command Completed (socket: True)
+2570 22:02:23.275675 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2570 22:02:23.275839 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2570 22:02:23.276209 Command Completed (socket: True)
+2570 22:02:23.276939 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2570 22:02:23.277446 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2570 22:02:23.277727 Command Completed (socket: True)
+2570 22:02:23.286264 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2570 22:02:23.286467 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2570 22:02:23.286793 Command Completed (socket: True)
+2570 22:02:23.287562 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2570 22:02:23.287905 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2570 22:02:23.288249 Command Completed (socket: True)
+2570 22:02:23.294484 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2570 22:02:23.294646 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2570 22:02:23.294960 Command Completed (socket: True)
+2570 22:02:23.295746 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2570 22:02:23.296072 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2570 22:02:23.296383 Command Completed (socket: True)
+2570 22:02:23.300101 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBPATH',), {}]
+2570 22:02:23.300400 Sending reply ('/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky:/home/henrique/bitbake-builds/build:/home/henrique/bitbake-builds/layers/openembedded-core/meta:/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp:/home/henrique/bitbake-builds/layers/meta-raspberrypi:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking:/home/henrique/bitbake-builds/layers/meta-newbridge', None)
+2570 22:02:23.300664 Command Completed (socket: True)
+2570 22:02:23.311012 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2570 22:02:23.311252 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2570 22:02:23.311589 Command Completed (socket: True)
+2570 22:02:23.312312 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2570 22:02:23.312622 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2570 22:02:23.312890 Command Completed (socket: True)
+2570 22:02:23.316384 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2570 22:02:23.316586 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2570 22:02:23.316849 Command Completed (socket: True)
+2570 22:02:23.317604 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2570 22:02:23.317892 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2570 22:02:23.318235 Command Completed (socket: True)
+2570 22:02:23.323586 Running command ['getLayerPriorities']
+2570 22:02:23.325161 Sending reply ([('core', '^/home/henrique/bitbake-builds/layers/openembedded-core/meta/', '^/home/henrique/bitbake-builds/layers/openembedded-core/meta/', 5), ('yocto', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/', 5), ('yoctobsp', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/', 5), ('raspberrypi', '^/home/henrique/bitbake-builds/layers/meta-raspberrypi/', '^/home/henrique/bitbake-builds/layers/meta-raspberrypi/', 9), ('openembedded-layer', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/', 5), ('meta-python', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/', 5), ('networking-layer', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/', 5), ('meta-newbridge', '^/home/henrique/bitbake-builds/layers/meta-newbridge/', '^/home/henrique/bitbake-builds/layers/meta-newbridge/', 10)], None)
+2570 22:02:23.325595 Command Completed (socket: True)
+2570 22:02:23.330731 Running command ['clientComplete']
+2570 22:02:23.331445 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7f4e77e339e0>>
+2570 22:02:23.331569 Sending reply (True, None)
+2570 22:02:23.332071 Command Completed (socket: True)
+2570 22:02:23.345970 Processing Client
+2570 22:02:23.346415 Disconnecting Client (socket: True)
+2570 22:02:23.351646 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7f4e77e339e0>>
+2570 22:02:23.352968 No timeout, exiting.
+2570 22:02:23.453524 Exiting (socket: True)
+2570 22:02:23.463441 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+2589 22:02:39.263086 --- Starting bitbake server pid 2589 at 2026-05-25 22:02:39.263038 ---
+2589 22:02:39.264661 Started bitbake server pid 2589
+2589 22:02:39.264971 Entering server connection loop
+2589 22:02:39.265031 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+2589 22:02:39.265625 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+2589 22:02:39.267210 Processing Client
+2589 22:02:39.267301 Connecting Client
+2589 22:02:39.267934 Running command ['setFeatures', [2, 1]]
+2589 22:02:39.268008 Sending reply (None, None)
+2589 22:02:39.268170 Command Completed (socket: True)
+2589 22:02:39.269435 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-7NoOOAgrdVZ8/agent.1857', 'SSH_AGENT_PID': '1858', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1571,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1571', 'WINDOWID': '56623107', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', 'core-image-minimal']]
+2589 22:02:40.189617 Base config valid
+/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-worker:210: DeprecationWarning: This process (pid=2715) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-worker:210: DeprecationWarning: This process (pid=2726) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2744 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2807 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2830 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2810 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 3087 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 2
+Client pids: 3088 3115 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 3115 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 3139 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 3897 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 4166 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 4347 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 4157 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 13233 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 13245 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 2
+Client pids: 13264 13265 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 13265 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 13334 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 13484 
+Server will shut down after all clients exit.
+/home/henrique/bitbake-builds/layers/bitbake/lib/hashserv/sqlite.py:448: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute(query, data)
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=2589) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+2589 22:02:41.513537 Sending reply (None, None)
+2589 22:02:41.514338 Command Completed (socket: True)
+2589 22:02:41.514969 Running command ['getVariable', 'BBINCLUDELOGS']
+2589 22:02:41.515466 Sending reply ('yes', None)
+2589 22:02:41.515746 Command Completed (socket: True)
+2589 22:02:41.516259 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+2589 22:02:41.516453 Sending reply (None, None)
+2589 22:02:41.516731 Command Completed (socket: True)
+2589 22:02:41.517233 Running command ['getSetVariable', 'BB_CONSOLELOG']
+2589 22:02:41.517789 Sending reply ('/home/henrique/bitbake-builds/build/tmp/log/cooker/raspberrypi0-2w-64/20260526010239.log', None)
+2589 22:02:41.518105 Command Completed (socket: True)
+2589 22:02:41.518587 Running command ['getSetVariable', 'BB_LOGCONFIG']
+2589 22:02:41.518793 Sending reply (None, None)
+2589 22:02:41.519073 Command Completed (socket: True)
+2589 22:02:41.528427 Running command ['getUIHandlerNum']
+2589 22:02:41.528644 Sending reply (1, None)
+2589 22:02:41.528930 Command Completed (socket: True)
+2589 22:02:41.529586 Running command ['setEventMask', 1, 20, {'BitBake.RunQueue.HashEquiv': 19, 'BitBake.SigGen.HashEquiv': 19}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+2589 22:02:41.529790 Sending reply (True, None)
+2589 22:02:41.530107 Command Completed (socket: True)
+2589 22:02:41.530614 Running command ['getVariable', 'BB_DEFAULT_TASK']
+2589 22:02:41.530799 Sending reply ('build', None)
+2589 22:02:41.531113 Command Completed (socket: True)
+2589 22:02:41.531598 Running command ['setConfig', 'cmd', 'build']
+2589 22:02:41.531755 Sending reply (None, None)
+2589 22:02:41.532046 Command Completed (socket: True)
+2589 22:02:41.532569 Running command ['buildTargets', ['core-image-minimal'], 'build']
+2589 22:02:41.532954 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x78196f158fe0>>
+2589 22:02:41.533010 Sending reply (True, None)
+2589 22:02:41.533307 Command Completed (socket: True)
+2589 22:02:41.600936 Parsing started
+2589 22:02:51.055205 Parse cache valid
+2589 22:02:56.578656 Registering idle function <function BBCooker.buildTargets.<locals>.buildTargetsIdle at 0x78195593f060>
+2589 22:02:56.578745 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x78196f158fe0>>
+2589 22:05:36.265488 Removing idle function <function BBCooker.buildTargets.<locals>.buildTargetsIdle at 0x78195593f060> at idleFinish
+2589 22:05:36.517588 Processing Client
+2589 22:05:36.518129 Disconnecting Client (socket: True)
+2589 22:05:36.519049 Parse cache invalidated
+2589 22:05:36.519152 No timeout, exiting.
+2589 22:05:36.619503 Exiting (socket: True)
+2589 22:05:36.636848 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+7374 20:28:39.394124 --- Starting bitbake server pid 7374 at 2026-05-26 20:28:39.394078 ---
+7374 20:28:39.395725 Started bitbake server pid 7374
+7374 20:28:39.396030 Entering server connection loop
+7374 20:28:39.396075 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+7374 20:28:39.396796 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+7374 20:28:39.398312 Processing Client
+7374 20:28:39.398402 Connecting Client
+7374 20:28:39.399061 Running command ['setFeatures', [2, 1]]
+7374 20:28:39.399136 Sending reply (None, None)
+7374 20:28:39.399275 Command Completed (socket: True)
+7374 20:28:39.400648 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-cOqw977dHQI7/agent.1865', 'SSH_AGENT_PID': '1866', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1580,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1580', 'WINDOWID': '60819272', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers', 'show-layers']]
+7374 20:28:40.428936 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=7374) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+7374 20:28:42.398397 Sending reply (None, None)
+7374 20:28:42.399198 Command Completed (socket: True)
+7374 20:28:42.400020 Running command ['parseConfiguration']
+7374 20:28:42.407978 Sending reply (None, None)
+7374 20:28:42.408303 Command Completed (socket: True)
+7374 20:28:42.409440 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBMULTICONFIG',), {}]
+7374 20:28:42.409876 Sending reply (None, None)
+7374 20:28:42.410139 Command Completed (socket: True)
+7374 20:28:42.411115 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBPATH',), {}]
+7374 20:28:42.411462 Sending reply ('/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky:/home/henrique/bitbake-builds/build:/home/henrique/bitbake-builds/layers/openembedded-core/meta:/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp:/home/henrique/bitbake-builds/layers/meta-raspberrypi:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking:/home/henrique/bitbake-builds/layers/meta-newbridge', None)
+7374 20:28:42.411810 Command Completed (socket: True)
+7374 20:28:42.459604 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+7374 20:28:42.459951 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+7374 20:28:42.460246 Command Completed (socket: True)
+7374 20:28:42.461098 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+7374 20:28:42.461890 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+7374 20:28:42.462218 Command Completed (socket: True)
+7374 20:28:42.469118 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+7374 20:28:42.469316 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+7374 20:28:42.469650 Command Completed (socket: True)
+7374 20:28:42.470348 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+7374 20:28:42.470789 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+7374 20:28:42.471070 Command Completed (socket: True)
+7374 20:28:42.479121 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+7374 20:28:42.479333 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+7374 20:28:42.479703 Command Completed (socket: True)
+7374 20:28:42.480423 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+7374 20:28:42.480796 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+7374 20:28:42.481102 Command Completed (socket: True)
+7374 20:28:42.496289 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+7374 20:28:42.496476 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+7374 20:28:42.496979 Command Completed (socket: True)
+7374 20:28:42.497699 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+7374 20:28:42.498089 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+7374 20:28:42.498427 Command Completed (socket: True)
+7374 20:28:42.501941 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+7374 20:28:42.502257 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+7374 20:28:42.502560 Command Completed (socket: True)
+7374 20:28:42.503343 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+7374 20:28:42.503675 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+7374 20:28:42.503954 Command Completed (socket: True)
+7374 20:28:42.507392 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBPATH',), {}]
+7374 20:28:42.507626 Sending reply ('/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky:/home/henrique/bitbake-builds/build:/home/henrique/bitbake-builds/layers/openembedded-core/meta:/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp:/home/henrique/bitbake-builds/layers/meta-raspberrypi:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking:/home/henrique/bitbake-builds/layers/meta-newbridge', None)
+7374 20:28:42.507901 Command Completed (socket: True)
+7374 20:28:42.518105 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+7374 20:28:42.518343 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+7374 20:28:42.518682 Command Completed (socket: True)
+7374 20:28:42.519406 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+7374 20:28:42.519771 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+7374 20:28:42.520046 Command Completed (socket: True)
+7374 20:28:42.525564 Running command ['getLayerPriorities']
+7374 20:28:42.526699 Sending reply ([('core', '^/home/henrique/bitbake-builds/layers/openembedded-core/meta/', '^/home/henrique/bitbake-builds/layers/openembedded-core/meta/', 5), ('yocto', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/', 5), ('yoctobsp', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/', 5), ('raspberrypi', '^/home/henrique/bitbake-builds/layers/meta-raspberrypi/', '^/home/henrique/bitbake-builds/layers/meta-raspberrypi/', 9), ('openembedded-layer', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/', 5), ('meta-python', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/', 5), ('networking-layer', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/', 5), ('meta-newbridge', '^/home/henrique/bitbake-builds/layers/meta-newbridge/', '^/home/henrique/bitbake-builds/layers/meta-newbridge/', 10)], None)
+7374 20:28:42.527049 Command Completed (socket: True)
+7374 20:28:42.532957 Running command ['clientComplete']
+7374 20:28:42.533626 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x73d012f3fa70>>
+7374 20:28:42.533740 Sending reply (True, None)
+7374 20:28:42.534185 Command Completed (socket: True)
+7374 20:28:42.602155 Processing Client
+7374 20:28:42.602853 Disconnecting Client (socket: True)
+7374 20:28:42.642336 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x73d012f3fa70>>
+7374 20:28:42.643566 No timeout, exiting.
+7374 20:28:42.743955 Exiting (socket: True)
+7374 20:28:42.754613 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+7388 20:28:43.782201 --- Starting bitbake server pid 7388 at 2026-05-26 20:28:43.782151 ---
+7388 20:28:43.783819 Started bitbake server pid 7388
+7388 20:28:43.784140 Entering server connection loop
+7388 20:28:43.784190 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+7388 20:28:43.784850 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+7388 20:28:43.786340 Processing Client
+7388 20:28:43.786432 Connecting Client
+7388 20:28:43.787097 Running command ['setFeatures', [2, 1]]
+7388 20:28:43.787171 Sending reply (None, None)
+7388 20:28:43.787309 Command Completed (socket: True)
+7388 20:28:43.788591 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-cOqw977dHQI7/agent.1865', 'SSH_AGENT_PID': '1866', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1580,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1580', 'WINDOWID': '60819272', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', 'core-image-minimal']]
+7388 20:28:44.722833 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=7388) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+7388 20:28:46.138566 Sending reply (None, None)
+7388 20:28:46.139625 Command Completed (socket: True)
+7388 20:28:46.140299 Running command ['getVariable', 'BBINCLUDELOGS']
+7388 20:28:46.140826 Sending reply ('yes', None)
+7388 20:28:46.141106 Command Completed (socket: True)
+7388 20:28:46.141763 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+7388 20:28:46.141990 Sending reply (None, None)
+7388 20:28:46.142256 Command Completed (socket: True)
+7388 20:28:46.142915 Running command ['getSetVariable', 'BB_CONSOLELOG']
+7388 20:28:46.143595 Sending reply ('/home/henrique/bitbake-builds/build/tmp/log/cooker/raspberrypi0-2w-64/20260526232843.log', None)
+7388 20:28:46.143898 Command Completed (socket: True)
+7388 20:28:46.144527 Running command ['getSetVariable', 'BB_LOGCONFIG']
+7388 20:28:46.144775 Sending reply (None, None)
+7388 20:28:46.145037 Command Completed (socket: True)
+7388 20:28:46.154767 Running command ['getUIHandlerNum']
+7388 20:28:46.155000 Sending reply (1, None)
+7388 20:28:46.155279 Command Completed (socket: True)
+7388 20:28:46.156062 Running command ['setEventMask', 1, 20, {'BitBake.SigGen.HashEquiv': 19, 'BitBake.RunQueue.HashEquiv': 19}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+7388 20:28:46.156331 Sending reply (True, None)
+7388 20:28:46.156626 Command Completed (socket: True)
+7388 20:28:46.157221 Running command ['getVariable', 'BB_DEFAULT_TASK']
+7388 20:28:46.157390 Sending reply ('build', None)
+7388 20:28:46.157722 Command Completed (socket: True)
+7388 20:28:46.158345 Running command ['setConfig', 'cmd', 'build']
+7388 20:28:46.158596 Sending reply (None, None)
+7388 20:28:46.158868 Command Completed (socket: True)
+7388 20:28:46.159562 Running command ['buildTargets', ['core-image-minimal'], 'build']
+7388 20:28:46.160004 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x732a60220560>>
+7388 20:28:46.160068 Sending reply (True, None)
+7388 20:28:46.160307 Command Completed (socket: True)
+7388 20:28:46.227415 Parsing started
+/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-worker:210: DeprecationWarning: This process (pid=7826) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-worker:210: DeprecationWarning: This process (pid=7871) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 7879 
+Server will shut down after all clients exit.
+/home/henrique/bitbake-builds/layers/bitbake/lib/hashserv/sqlite.py:448: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute(query, data)
+Error talking to server: Connection closed
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 26537 
+Server will shut down after all clients exit.
+7388 20:28:47.127400 Parse cache valid
+7388 20:34:50.171184 Registering idle function <function BBCooker.buildTargets.<locals>.buildTargetsIdle at 0x732a46e6b9c0>
+7388 20:34:50.171298 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x732a60220560>>
+7388 20:36:32.939821 Running command ['ping']
+7388 20:36:32.939906 Sending reply ('Still alive!', None)
+7388 20:36:32.940066 Command Completed (socket: True)
+7388 20:37:33.024104 Running command ['ping']
+7388 20:37:33.024192 Sending reply ('Still alive!', None)
+7388 20:37:33.024371 Command Completed (socket: True)
+7388 20:38:33.105059 Running command ['ping']
+7388 20:38:33.105143 Sending reply ('Still alive!', None)
+7388 20:38:33.105315 Command Completed (socket: True)
+7388 20:40:37.089641 Removing idle function <function BBCooker.buildTargets.<locals>.buildTargetsIdle at 0x732a46e6b9c0> at idleFinish
+7388 20:40:37.340859 Processing Client
+7388 20:40:37.341022 Disconnecting Client (socket: True)
+7388 20:40:37.341436 Parse cache invalidated
+7388 20:40:37.341508 No timeout, exiting.
+7388 20:40:37.441815 Exiting (socket: True)
+7388 20:40:37.456556 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+26806 20:42:14.346642 --- Starting bitbake server pid 26806 at 2026-05-26 20:42:14.346593 ---
+26806 20:42:14.348256 Started bitbake server pid 26806
+26806 20:42:14.348594 Entering server connection loop
+26806 20:42:14.348658 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+26806 20:42:14.349294 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+26806 20:42:14.350427 Processing Client
+26806 20:42:14.350562 Connecting Client
+26806 20:42:14.351432 Running command ['setFeatures', [2, 1]]
+26806 20:42:14.351557 Sending reply (None, None)
+26806 20:42:14.351725 Command Completed (socket: True)
+26806 20:42:14.353195 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-cOqw977dHQI7/agent.1865', 'SSH_AGENT_PID': '1866', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1580,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1580', 'WINDOWID': '60819272', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', 'core-image-minimal']]
+26806 20:42:15.341585 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=26806) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+26806 20:42:17.521527 Sending reply (None, None)
+26806 20:42:17.522168 Command Completed (socket: True)
+26806 20:42:17.522774 Running command ['getVariable', 'BBINCLUDELOGS']
+26806 20:42:17.523178 Sending reply ('yes', None)
+26806 20:42:17.523421 Command Completed (socket: True)
+26806 20:42:17.523944 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+26806 20:42:17.524116 Sending reply (None, None)
+26806 20:42:17.524357 Command Completed (socket: True)
+26806 20:42:17.524845 Running command ['getSetVariable', 'BB_CONSOLELOG']
+26806 20:42:17.525372 Sending reply ('/home/henrique/bitbake-builds/build/tmp/log/cooker/raspberrypi0-2w-64/20260526234214.log', None)
+26806 20:42:17.525629 Command Completed (socket: True)
+26806 20:42:17.526121 Running command ['getSetVariable', 'BB_LOGCONFIG']
+26806 20:42:17.526311 Sending reply (None, None)
+26806 20:42:17.526607 Command Completed (socket: True)
+26806 20:42:17.534933 Running command ['getUIHandlerNum']
+26806 20:42:17.535080 Sending reply (1, None)
+26806 20:42:17.535254 Command Completed (socket: True)
+26806 20:42:17.535758 Running command ['setEventMask', 1, 20, {'BitBake.RunQueue.HashEquiv': 19, 'BitBake.SigGen.HashEquiv': 19}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+26806 20:42:17.535905 Sending reply (True, None)
+26806 20:42:17.536095 Command Completed (socket: True)
+26806 20:42:17.536536 Running command ['getVariable', 'BB_DEFAULT_TASK']
+26806 20:42:17.536636 Sending reply ('build', None)
+26806 20:42:17.536822 Command Completed (socket: True)
+26806 20:42:17.537224 Running command ['setConfig', 'cmd', 'build']
+26806 20:42:17.537332 Sending reply (None, None)
+26806 20:42:17.537542 Command Completed (socket: True)
+26806 20:42:17.537975 Running command ['buildTargets', ['core-image-minimal'], 'build']
+26806 20:42:17.538240 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x741b268f0fe0>>
+26806 20:42:17.538283 Sending reply (True, None)
+26806 20:42:17.538457 Command Completed (socket: True)
+26806 20:42:17.610026 Parsing started
+Process Parser-2:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2025, in run
+    self.realrun()
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2081, in realrun
+    self.results.join_thread()
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 151, in join_thread
+    self._jointhread()
+  File "/usr/lib/python3.12/multiprocessing/util.py", line 227, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 219, in _finalize_join
+    thread.join()
+  File "/usr/lib/python3.12/threading.py", line 1147, in join
+    self._wait_for_tstate_lock()
+  File "/usr/lib/python3.12/threading.py", line 1167, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2013, in catch_sig
+    self.handle_sig(signum, frame)
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2020, in handle_sig
+    signal.default_int_handler(signum, frame)
+KeyboardInterrupt
+Process Parser-4:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2025, in run
+    self.realrun()
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2081, in realrun
+    self.results.join_thread()
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 151, in join_thread
+    self._jointhread()
+  File "/usr/lib/python3.12/multiprocessing/util.py", line 227, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 219, in _finalize_join
+    thread.join()
+  File "/usr/lib/python3.12/threading.py", line 1147, in join
+    self._wait_for_tstate_lock()
+  File "/usr/lib/python3.12/threading.py", line 1167, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2013, in catch_sig
+    self.handle_sig(signum, frame)
+  File "/home/henrique/bitbake-builds/layers/bitbake/lib/bb/cooker.py", line 2020, in handle_sig
+    signal.default_int_handler(signum, frame)
+KeyboardInterrupt
+26806 20:42:18.119118 Parse cache valid
+26806 20:42:25.948051 Running command ['stateShutdown']
+26806 20:42:25.957614 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x741b268f0fe0>> at idleFinish
+26806 20:42:29.272748 Sending reply (None, None)
+26806 20:42:29.273139 Command Completed (socket: True)
+26806 20:42:29.465420 Processing Client
+26806 20:42:29.465628 Disconnecting Client (socket: True)
+26806 20:42:29.466325 Parse cache invalidated
+26806 20:42:29.466408 No timeout, exiting.
+26806 20:42:29.566634 Exiting (socket: True)
+26806 20:42:29.577926 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+2459 21:17:30.055774 --- Starting bitbake server pid 2459 at 2026-05-26 21:17:30.055727 ---
+2459 21:17:30.057452 Started bitbake server pid 2459
+2459 21:17:30.057908 Entering server connection loop
+2459 21:17:30.057979 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+2459 21:17:30.058774 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+2459 21:17:30.059703 Processing Client
+2459 21:17:30.059801 Connecting Client
+2459 21:17:30.060499 Running command ['setFeatures', [2, 1]]
+2459 21:17:30.060575 Sending reply (None, None)
+2459 21:17:30.060730 Command Completed (socket: True)
+2459 21:17:30.061932 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-WYBoANipmXbW/agent.1852', 'SSH_AGENT_PID': '1853', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1567,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1567', 'WINDOWID': '60817411', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-layers', 'show-layers']]
+2459 21:17:31.111826 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=2459) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+2459 21:17:32.933341 Sending reply (None, None)
+2459 21:17:32.933824 Command Completed (socket: True)
+2459 21:17:32.934196 Running command ['parseConfiguration']
+2459 21:17:32.940046 Sending reply (None, None)
+2459 21:17:32.940266 Command Completed (socket: True)
+2459 21:17:32.940783 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBMULTICONFIG',), {}]
+2459 21:17:32.941006 Sending reply (None, None)
+2459 21:17:32.941170 Command Completed (socket: True)
+2459 21:17:32.941612 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBPATH',), {}]
+2459 21:17:32.941812 Sending reply ('/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky:/home/henrique/bitbake-builds/build:/home/henrique/bitbake-builds/layers/openembedded-core/meta:/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp:/home/henrique/bitbake-builds/layers/meta-raspberrypi:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking:/home/henrique/bitbake-builds/layers/meta-newbridge', None)
+2459 21:17:32.941992 Command Completed (socket: True)
+2459 21:17:32.968085 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2459 21:17:32.968270 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2459 21:17:32.968475 Command Completed (socket: True)
+2459 21:17:32.968848 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2459 21:17:32.969238 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2459 21:17:32.969452 Command Completed (socket: True)
+2459 21:17:32.975721 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2459 21:17:32.975832 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2459 21:17:32.976024 Command Completed (socket: True)
+2459 21:17:32.976365 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2459 21:17:32.976578 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2459 21:17:32.976751 Command Completed (socket: True)
+2459 21:17:32.980589 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2459 21:17:32.980714 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2459 21:17:32.980899 Command Completed (socket: True)
+2459 21:17:32.981220 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2459 21:17:32.981449 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2459 21:17:32.981623 Command Completed (socket: True)
+2459 21:17:32.984389 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2459 21:17:32.984480 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2459 21:17:32.984640 Command Completed (socket: True)
+2459 21:17:32.984957 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2459 21:17:32.985132 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2459 21:17:32.985292 Command Completed (socket: True)
+2459 21:17:32.986761 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2459 21:17:32.986920 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2459 21:17:32.987083 Command Completed (socket: True)
+2459 21:17:32.987418 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2459 21:17:32.987621 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2459 21:17:32.987787 Command Completed (socket: True)
+2459 21:17:32.989267 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBPATH',), {}]
+2459 21:17:32.989383 Sending reply ('/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky:/home/henrique/bitbake-builds/build:/home/henrique/bitbake-builds/layers/openembedded-core/meta:/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp:/home/henrique/bitbake-builds/layers/meta-raspberrypi:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python:/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking:/home/henrique/bitbake-builds/layers/meta-newbridge', None)
+2459 21:17:32.989545 Command Completed (socket: True)
+2459 21:17:32.994393 Running command ['dataStoreConnectorCmd', 0, 'getVar', ('BBLAYERS',), {}]
+2459 21:17:32.994490 Sending reply ('   /home/henrique/bitbake-builds/layers/openembedded-core/meta   /home/henrique/bitbake-builds/layers/meta-yocto/meta-poky   /home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp   /home/henrique/bitbake-builds/layers/meta-raspberrypi   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-python   /home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking   /home/henrique/bitbake-builds/layers/meta-newbridge   ', None)
+2459 21:17:32.994654 Command Completed (socket: True)
+2459 21:17:32.994970 Running command ['dataStoreConnectorVarHistCmd', 0, 'get_variable_items_files', ('BBFILE_COLLECTIONS',), {}]
+2459 21:17:32.995165 Sending reply ({'core': '/home/henrique/bitbake-builds/layers/openembedded-core/meta/conf/layer.conf', 'yocto': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/conf/layer.conf', 'yoctobsp': '/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/conf/layer.conf', 'raspberrypi': '/home/henrique/bitbake-builds/layers/meta-raspberrypi/conf/layer.conf', 'openembedded-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/conf/layer.conf', 'meta-python': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/conf/layer.conf', 'networking-layer': '/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/conf/layer.conf', 'meta-newbridge': '/home/henrique/bitbake-builds/layers/meta-newbridge/conf/layer.conf'}, None)
+2459 21:17:32.995340 Command Completed (socket: True)
+2459 21:17:32.997790 Running command ['getLayerPriorities']
+2459 21:17:32.998517 Sending reply ([('core', '^/home/henrique/bitbake-builds/layers/openembedded-core/meta/', '^/home/henrique/bitbake-builds/layers/openembedded-core/meta/', 5), ('yocto', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-poky/', 5), ('yoctobsp', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/', '^/home/henrique/bitbake-builds/layers/meta-yocto/meta-yocto-bsp/', 5), ('raspberrypi', '^/home/henrique/bitbake-builds/layers/meta-raspberrypi/', '^/home/henrique/bitbake-builds/layers/meta-raspberrypi/', 9), ('openembedded-layer', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-oe/', 5), ('meta-python', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-python/', 5), ('networking-layer', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/', '^/home/henrique/bitbake-builds/layers/meta-openembedded/meta-networking/', 5), ('meta-newbridge', '^/home/henrique/bitbake-builds/layers/meta-newbridge/', '^/home/henrique/bitbake-builds/layers/meta-newbridge/', 10)], None)
+2459 21:17:32.998730 Command Completed (socket: True)
+2459 21:17:33.001393 Running command ['clientComplete']
+2459 21:17:33.001621 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7a36f98f0fe0>>
+2459 21:17:33.001672 Sending reply (True, None)
+2459 21:17:33.001872 Command Completed (socket: True)
+2459 21:17:33.023719 Processing Client
+2459 21:17:33.024006 Disconnecting Client (socket: True)
+2459 21:17:33.093363 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7a36f98f0fe0>>
+2459 21:17:33.094030 No timeout, exiting.
+2459 21:17:33.194430 Exiting (socket: True)
+2459 21:17:33.203253 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
+2473 21:17:34.221953 --- Starting bitbake server pid 2473 at 2026-05-26 21:17:34.221904 ---
+2473 21:17:34.223578 Started bitbake server pid 2473
+2473 21:17:34.223882 Entering server connection loop
+2473 21:17:34.223936 Lockfile is: /home/henrique/bitbake-builds/build/bitbake.lock
+Socket is /home/henrique/bitbake-builds/build/bitbake.sock (True)
+2473 21:17:34.224554 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+2473 21:17:34.225994 Processing Client
+2473 21:17:34.226069 Connecting Client
+2473 21:17:34.226681 Running command ['setFeatures', [2, 1]]
+2473 21:17:34.226753 Sending reply (None, None)
+2473 21:17:34.226885 Command Completed (socket: True)
+2473 21:17:34.228568 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': [], 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'SSH_AUTH_SOCK': '/tmp/ssh-WYBoANipmXbW/agent.1852', 'SSH_AGENT_PID': '1853', 'PWD': '/home/henrique/bitbake-builds/build', 'LOGNAME': 'henrique', 'HOME': '/home/henrique', 'BBPATH': '/home/henrique/bitbake-builds/build', 'USER': 'henrique', 'PATH': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:/home/henrique/.deno/bin:/home/henrique/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/henrique/.local/bin:/home/henrique/.local/bin', 'LC_ALL': 'en_US.UTF-8', 'SESSION_MANAGER': 'local/henrique-Inspiron-3421:@/tmp/.ICE-unix/1567,unix/henrique-Inspiron-3421:/tmp/.ICE-unix/1567', 'WINDOWID': '60817411', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xfce:/etc/xdg', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'OE_ADDED_PATHS': '/home/henrique/bitbake-builds/layers/openembedded-core/scripts:/home/henrique/bitbake-builds/layers/bitbake/bin:', 'CLUTTER_BACKEND': 'x11', 'LANGUAGE': 'pt_BR:pt:en', 'DESKTOP_SESSION': 'xfce', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'xfce', 'XDG_SESSION_TYPE': 'x11', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'XAUTHORITY': '/home/henrique/.Xauthority', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/henrique', 'GDM_LANG': 'pt_BR', 'LANG': 'pt_BR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'XDG_CURRENT_DESKTOP': 'XFCE', 'VTE_VERSION': '7600', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/henrique/bitbake-builds/layers/bitbake/lib:', 'TERM': 'xterm-256color', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'DISPLAY': ':0.0', 'SHLVL': '1', 'XDG_VTNR': '7', 'XDG_SESSION_ID': 'c1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'COMPIZ_CONFIG_PROFILE': 'mint', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_DATA_DIRS': '/usr/share/xfce4:/home/henrique/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'GDMSESSION': 'xfce', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/home/henrique/bitbake-builds/build', 'OLDPWD': '/home/henrique/bitbake-builds', '_': '/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake'}, ['/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake', 'core-image-minimal']]
+2473 21:17:35.129908 Base config valid
+/usr/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=2473) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+2473 21:17:36.444875 Sending reply (None, None)
+2473 21:17:36.445269 Command Completed (socket: True)
+2473 21:17:36.445612 Running command ['getVariable', 'BBINCLUDELOGS']
+2473 21:17:36.445825 Sending reply ('yes', None)
+2473 21:17:36.445963 Command Completed (socket: True)
+2473 21:17:36.446200 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+2473 21:17:36.446293 Sending reply (None, None)
+2473 21:17:36.446434 Command Completed (socket: True)
+2473 21:17:36.446655 Running command ['getSetVariable', 'BB_CONSOLELOG']
+2473 21:17:36.446956 Sending reply ('/home/henrique/bitbake-builds/build/tmp/log/cooker/raspberrypi0-2w-64/20260527001734.log', None)
+2473 21:17:36.447091 Command Completed (socket: True)
+2473 21:17:36.447304 Running command ['getSetVariable', 'BB_LOGCONFIG']
+2473 21:17:36.447410 Sending reply (None, None)
+2473 21:17:36.447526 Command Completed (socket: True)
+2473 21:17:36.452144 Running command ['getUIHandlerNum']
+2473 21:17:36.452242 Sending reply (1, None)
+2473 21:17:36.452401 Command Completed (socket: True)
+2473 21:17:36.452665 Running command ['setEventMask', 1, 20, {'BitBake.SigGen.HashEquiv': 19, 'BitBake.RunQueue.HashEquiv': 19}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+2473 21:17:36.452768 Sending reply (True, None)
+2473 21:17:36.452893 Command Completed (socket: True)
+2473 21:17:36.453114 Running command ['getVariable', 'BB_DEFAULT_TASK']
+2473 21:17:36.453188 Sending reply ('build', None)
+2473 21:17:36.453306 Command Completed (socket: True)
+2473 21:17:36.453538 Running command ['setConfig', 'cmd', 'build']
+2473 21:17:36.453604 Sending reply (None, None)
+2473 21:17:36.453736 Command Completed (socket: True)
+2473 21:17:36.453962 Running command ['buildTargets', ['core-image-minimal'], 'build']
+2473 21:17:36.454142 Registering idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7d2c917f39b0>>
+2473 21:17:36.454168 Sending reply (True, None)
+2473 21:17:36.454274 Command Completed (socket: True)
+2473 21:17:36.457681 Parsing started
+/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-worker:210: DeprecationWarning: This process (pid=2676) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+/home/henrique/bitbake-builds/layers/bitbake/bin/bitbake-worker:210: DeprecationWarning: This process (pid=2703) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 2711 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 11851 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 11863 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 2
+Client pids: 11882 11883 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 11883 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 11953 
+Server will shut down after all clients exit.
+Server refused shutdown.  Remaining client fds: 1
+Client pids: 12232 
+Server will shut down after all clients exit.
+/home/henrique/bitbake-builds/layers/bitbake/lib/hashserv/sqlite.py:448: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute(query, data)
+2473 21:17:37.318890 Parse cache valid
+2473 21:23:14.873190 Registering idle function <function BBCooker.buildTargets.<locals>.buildTargetsIdle at 0x7d2c73eedb20>
+2473 21:23:14.873261 Removing idle function <bound method Command.runAsyncCommand of <bb.command.Command object at 0x7d2c917f39b0>>
+2473 21:25:12.534913 Removing idle function <function BBCooker.buildTargets.<locals>.buildTargetsIdle at 0x7d2c73eedb20> at idleFinish
+2473 21:25:12.787312 Processing Client
+2473 21:25:12.787796 Disconnecting Client (socket: True)
+2473 21:25:12.788743 Parse cache invalidated
+2473 21:25:12.788839 No timeout, exiting.
+2473 21:25:12.889157 Exiting (socket: True)
+2473 21:25:12.897697 Exiting as we could obtain the lock
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/henrique/bitbake-builds/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>
