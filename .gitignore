@@ -1,12 +1,42 @@
-# Ignora pastas de saída e cache (o "pesado")
-build/tmp/
-build/sstate-cache/
-build/cache/
-build/downloads/
+# Yocto Build Artifacts & Heavy Directories
+# Ignore the entire build directory to prevent accidental commits of heavy artifacts
+build/*
+!build/conf/
 
-# Ignora as imagens geradas (você pode subir apenas o link ou log se quiser)
-build/tmp/deploy/images/
-
-# Mantém apenas o que importa
+# Preserve Yocto configuration files tracked inside build/conf/
 !build/conf/local.conf
 !build/conf/bblayers.conf
+!build/conf/templateconf.cfg
+
+# Root-level Yocto directories
+downloads/
+sstate-cache/
+tmp/
+deploy/
+recipe-sysroot/
+recipe-sysroot-native/
+cache/
+
+# C/C++ Build Artifacts
+*.o
+*.so
+*.out
+*.a
+CMakeCache.txt
+CMakeFiles/
+Makefile
+compile_commands.json
+
+# Bitbake Caches, Logs, and Locks
+bitbake-cookerdaemon.log
+*.lock
+*.log
+__pycache__/
+*.pyc
+
+# IDE and OS Artifacts
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

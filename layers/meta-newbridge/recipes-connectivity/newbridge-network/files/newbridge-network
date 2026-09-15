@@ -1,0 +1,78 @@
+#!/bin/sh
+# Utilitario de inicializacao automatica em segundo plano (SysVinit)
+
+WLAN_IF="wlan0"
+CONF_PATH="/etc/wpa_supplicant/wpa_supplicant.conf"
+LOG_FILE="/var/log/newbridge-network.log"
+
+run_network() {
+    exec > "$LOG_FILE" 2>&1
+    echo "[+] Iniciando sequencia de conexao automatica..."
+
+    # Aguarda a interface de rede estar disponivel no kernel
+    i=0
+    while [ $i -lt 15 ]; do
+        if ip link show "$WLAN_IF" > /dev/null 2>&1; then
+            break
+        fi
+        sleep 1
+        i=$((i+1))
+    done
+
+    if ! ip link show "$WLAN_IF" > /dev/null 2>&1; then
+        echo "[!] Erro: Interface $WLAN_IF nao encontrada."
+        exit 1
+    fi
+
+    echo "[+] Ativando a interface de rede..."
+    ip link set "$WLAN_IF" up
+    sleep 2
+
+    echo "[+] Desativando economia de energia..."
+    iw dev "$WLAN_IF" set power_save off 2>/dev/null || true
+
+    echo "[+] Reiniciando daemons de rede..."
+    killall wpa_supplicant 2>/dev/null || true
+    killall udhcpc 2>/dev/null || true
+    sleep 1
+
+    echo "[+] Autenticando com o Hotspot..."
+    wpa_supplicant -B -i "$WLAN_IF" -c "$CONF_PATH"
+
+    sleep 3
+
+    echo "[+] Solicitando IP via DHCP..."
+    udhcpc -i "$WLAN_IF" -b
+    
+    sleep 3
+    IP_ASSIGNED=$(ip addr show dev "$WLAN_IF" | awk '/inet / {print $2}' | cut -d/ -f1)
+
+    if [ -n "$IP_ASSIGNED" ]; then
+        echo "[+] Rede inicializada: $IP_ASSIGNED"
+    else
+        echo "[!] Falha ao obter IP."
+    fi
+}
+
+case "$1" in
+    start)
+        # Executa em segundo plano para nao travar a inicializacao do sistema
+        run_network &
+        ;;
+    stop)
+        killall udhcpc 2>/dev/null || true
+        killall wpa_supplicant 2>/dev/null || true
+        ip addr flush dev "$WLAN_IF" 2>/dev/null || true
+        ip link set "$WLAN_IF" down 2>/dev/null || true
+        ;;
+    restart)
+        $0 stop
+        sleep 2
+        $0 start
+        ;;
+    *)
+        $0 start
+        ;;
+esac
+
+exit 0

@@ -5,10 +5,11 @@ auto lo
 iface lo inet loopback
 
 # Wireless interfaces
-iface wlan0 inet dhcp
-	wireless_mode managed
-	wireless_essid any
-	wpa-driver wext
+auto wlan0
+iface wlan0 inet static
+	address 192.168.1.50
+	netmask 255.255.255.0
+	gateway 192.168.1.1
 	wpa-conf /etc/wpa_supplicant.conf
 
 iface atml0 inet dhcp
